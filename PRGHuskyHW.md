@@ -1,9 +1,12 @@
 # Hardware Setup for the PRGHusky
 
+## Table of Contents
+
+
 ## What is PRG Husky?
 PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera with an IMU, a front facing monocular camera and an Intel Up computing board. It was originally designed for use in ENAE 788M: Hands-on autonomous aerial robotics course at University of Maryland, College Park. 
 
-### Bill of Materials
+## Bill of Materials
 | Item     		|      Qty        |  Cost (USD) |  Sourcing Link(s) |
 |----------|-------------  |------ | ------ |
 | Parrot Bebop 2 Refurbished |  1 | 220 | |
@@ -17,7 +20,7 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 | Bolts, Nuts and Standoffs  |  - | 25 | |
 
 
-#### Details on required Bolts, Nuts and Standoffs
+### Details on required Bolts, Nuts and Standoffs
 | Item     		|      Qty        |  
 |----------|-------------  |
 | 6 mm M2 Bolts  |  4 | 
@@ -30,7 +33,7 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 | 20 mm Nylon M3 M-F Standoff  |  12 | 
 | M3 Nuts  |  4 |
 
-#### Tools and Miscellaneous Items Required
+### Tools and Miscellaneous Items Required
 - M2 and M3 Allen keys 
 - T5 Screwdriver
 - Electrical Tape
@@ -38,3 +41,10 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 - Hot Glue Gun with sticks
 - Soldering Iron with Solder 
 - 22 AWG Wire
+
+## Where to get watercut and 3D printing done?
+
+
+## Assembly Instructions
+1. Gather all your tools and the Parrot Bebop 2
+<img src="Images/PRGHusky/PRGHuskyAssembly/1.png" width="480">
