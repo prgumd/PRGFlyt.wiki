@@ -47,4 +47,6 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 
 ## Assembly Instructions
 1. Gather all your tools and the Parrot Bebop 2
+<center>
 <img src="Images/PRGHusky/PRGHuskyAssembly/1.png" width="480">
+</center>
