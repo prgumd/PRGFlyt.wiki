@@ -3,7 +3,7 @@ Welcome to the **PRGFlyt** wiki!
 
 *** 
 1. Hardware Setup <br>
-    1.1. [PRGHusky](PRGHusky)<br>
+    1.1. [PRGHusky](PRGHuskyHW)<br>
 2. Software Setup <br>
     2.1. [Ubuntu Setup](UbuntuSetup)<br>
 
