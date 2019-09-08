@@ -2,9 +2,9 @@ Welcome to the **PRGFlyt** wiki!
 [[PRGFlytLogo.png]]
 
 *** 
-1. [Hardware Setup](Hardware Setup)
-    1.1. [PRGHusky](PRGHusky)
-2. [Software Setup](Software Setup)
-    2.1. [Ubuntu Setup](Ubuntu Setup)
+1. [Hardware Setup](Hardware Setup) <br>
+    1.1. [PRGHusky](PRGHusky)<br>
+2. [Software Setup](Software Setup)<br>
+    2.1. [Ubuntu Setup](Ubuntu Setup)<br>
 
 
