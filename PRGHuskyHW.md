@@ -1,12 +1,22 @@
 # Hardware Setup for the PRGHusky
 
 ## Table of Contents
+- 1. [What is PRG Husky](#prghusky)
+- 2. [Bill Of Materials](#bom)
+	- 2.1. [Details On Required Bolts, Nuts and Standoffs](#bolts)
+	- 2.2. [Tools And Miscellaneous Items Required](#tools)
+- 3. [Where Can I Get Watercutting And 3D Printing Done?](#watercutting)
+- 4. [Assembly Instructions](#assembly)
 
 
-## What is PRG Husky?
-PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera with an IMU, a front facing monocular camera and an Intel Up computing board. It was originally designed for use in ENAE 788M: Hands-on autonomous aerial robotics course at University of Maryland, College Park. 
+## 1. What Is PRG Husky?
+<a name="prghusky"/>
 
-## Bill of Materials
+PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera with an IMU, a front facing monocular camera and an Intel Up computing board. It was originally designed for use in [ENAE 788M: Hands-on autonomous aerial robotics](http://prg.cs.umd.edu/enae788m) course at University of Maryland, College Park. 
+
+## 2. Bill Of Materials
+<a name="bom"/>
+
 | Item     		|      Qty        |  Cost (USD) |  Sourcing Link(s) |
 |----------|-------------  |------ | ------ |
 | Parrot Bebop 2 Refurbished |  1 | 220 | [Link](https://www.amazon.com/dp/B072FVJ8JC/ref=twister_B078BQBCC3?_encoding=UTF8&th=1) |
@@ -20,7 +30,9 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 | Bolts, Nuts and Standoffs  |  - | 25 | [Link1](https://www.amazon.com/Female-Thread-Standoff-Spacer-Pillar/dp/B07FZKCZQ5/ref=sr_1_4?keywords=nylon+standoff+m3+20mm&qid=1561577013&s=gateway&sr=8-4), [Link2](https://www.amazon.com/Adiyer-Metric-Screws-Assortment-Socket/dp/B07HF8PH1Y/ref=sr_1_1?keywords=m3+bolts+16+mm&qid=1567036862&s=gateway&sr=8-1), [Link3](https://www.amazon.com/Litorange-320PCS-Standoff-Assorted-Assortment/dp/B07D78PFQL/ref=sr_1_1?crid=3789B7B2R7H19&keywords=litorange+320pcs+m2+male+female+nylon&qid=1567037047&s=gateway&sprefix=litorange+320%2Caps%2C128&sr=8-1), [Link4](https://www.amazon.com/Kwokker-Pieces-Screws-Assortment-Storage/dp/B07K1DV93T/ref=sr_1_1?keywords=m2+bolts+black&qid=1567037209&s=gateway&sr=8-1) |
 
 
-### Details on required Bolts, Nuts and Standoffs
+### 2.1. Details On Required Bolts, Nuts and Standoffs
+<a name="bolts"/>
+
 | Item     		|      Qty        |  
 |----------|-------------  |
 | 6 mm M2 Bolts  |  4 | 
@@ -33,7 +45,9 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 | 20 mm Nylon M3 M-F Standoff  |  12 | 
 | M3 Nuts  |  4 |
 
-### Tools and Miscellaneous Items Required
+### 2.2. Tools And Miscellaneous Items Required
+<a name="tools"/>
+
 - [M2 and M3 Allen keys](https://www.amazon.com/HORUSDY-Wrench-Metric-30-Piece-0-7mm-10mm/dp/B075BZGJJK/ref=sxin_3_ac_d_rm?ac_md=2-2-YWxsZW4ga2V5IHNldCBtZXRyaWM%3D-ac_d_rm&crid=15U26GHBUJTIE&keywords=allen+key+set&pd_rd_i=B075BZGJJK&pd_rd_r=df5648de-7140-4907-a1c0-219867db27fd&pd_rd_w=J54eg&pd_rd_wg=NKUC8&pf_rd_p=404c4843-2c96-4d0d-a5fe-2b0598693e61&pf_rd_r=G4WWY2AK6JJB4S5A2HFP&qid=1568012010&s=gateway&sprefix=allen+keys%2Caps%2C185) 
 - [T5 Screwdriver](https://www.amazon.com/Nanch-Precision-Screwdriver-Smartphone-Electronics/dp/B00QZLV03O/ref=sr_1_23?crid=2TU1ZVB0LVV45&keywords=micro+screwdriver+bit+set&qid=1561587679&s=gateway&sprefix=screwdriver+bit+set+micro%2Caps%2C147&sr=8-23)
 - [Electrical Tape](https://www.amazon.com/Cambridge-Electrical-Black-Professional-Listed/dp/B0143LD8QY/ref=sr_1_5?keywords=electrical+tape&qid=1568012098&s=gateway&sr=8-5)
@@ -43,10 +57,13 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 - [22 AWG Wire](https://www.amazon.com/65-6ft-Extension-JACKYLED-Strips-Single/dp/B00QTCBZ4I/ref=sr_1_6?keywords=22+awg+wire&qid=1568012452&s=gateway&sr=8-6)
 - [Liquid Electrical Tape](https://www.amazon.com/Gardner-Bender-07315001126-LTB-400-Electrical/dp/B000FPAN2K/ref=sr_1_3?crid=25BBHDF4HPIDA&keywords=liquid+electrical+tape&qid=1568012474&s=gateway&sprefix=liquid+eletric+%2Caps%2C246&sr=8-3)
 
-## Where to get watercut and 3D printing done?
+## 3. Where Can I Get Watercutting And 3D Printing Done?
+<a name="watercutting"/>
 
+For University of Maryland, College Park students use Terrapin Works service and submit jobs through [Papercut](https://maker.umd.edu/user) server. Others can use an online service such as [this](https://www.3dsystems.com/on-demand-manufacturing?utm_medium=search&utm_source=bing&utm_campaign=70134000001YYzG&utm_term=3d+printing+service&utm_content=ODM+-+General+-+English&msclkid=b0f4b67de4e819900839eb081d4a36fd&gclid=CLT3gMSWw-QCFVDxswod2D4D5g&gclsrc=ds) and [this](https://dragonplate.com/cnc-cutting-service) or use your own 3D printer/water cutter. 
 
-## Assembly Instructions
+## 4. Assembly Instructions
+<a name="assembly"/>
 
 Note that doing this to your Bebop 2 will void all it's warranty!
 
@@ -200,8 +217,5 @@ Now, put the GPS unit back on.
 39. Now plug in the USB cables to the cameras and the WiFi module. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/47.png" width="480"> 
 
-40. Congratulations! the hardware setup for the PRGHusky is now complete. Now proceed to the software setup. 
+40. Congratulations! the hardware setup for the PRGHusky is now complete. Now proceed to the [software setup](PRGHuskySW). 
 <img src="Images/PRGHusky/PRGHuskyAssembly/48.png" width="480"> 
-
-
-MODIFY HARDWARE!!!!
