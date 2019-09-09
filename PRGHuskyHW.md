@@ -1,12 +1,12 @@
 # Hardware Setup for the PRGHusky
 
 ## Table of Contents
-- 1. [What is PRG Husky](#prghusky)
-- 2. [Bill Of Materials](#bom)
-	- 2.1. [Details On Required Bolts, Nuts and Standoffs](#bolts)
-	- 2.2. [Tools And Miscellaneous Items Required](#tools)
-- 3. [Where Can I Get Watercutting And 3D Printing Done?](#watercutting)
-- 4. [Assembly Instructions](#assembly)
+- [1. What is PRG Husky](#prghusky)
+- [2. Bill Of Materials](#bom)
+	- [2.1. Details On Required Bolts, Nuts and Standoffs](#bolts)
+	- [2.2. Tools And Miscellaneous Items Required](#tools)
+- [3. Where Can I Get Watercutting And 3D Printing Done?](#watercutting)
+- [4. Assembly Instructions](#assembly)
 
 
 ## 1. What Is PRG Husky?
