@@ -9,15 +9,15 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 ## Bill of Materials
 | Item     		|      Qty        |  Cost (USD) |  Sourcing Link(s) |
 |----------|-------------  |------ | ------ |
-| Parrot Bebop 2 Refurbished |  1 | 220 | |
-| Tara Stereo Camera |  1 | 299 | |
-| Leopard Imaging Mono Camera |  1 | 229 | |
-| Intel Up Board |  1 | 159 | |
-| Carbon Fiber |  1 | 30 | |
-| Pololu 5V 5A regulator |  1 | 15 | |
-| WiFi Dongle |  1 | 14 | |
-| USB Cables |  2 | 30 | |
-| Bolts, Nuts and Standoffs  |  - | 25 | |
+| Parrot Bebop 2 Refurbished |  1 | 220 | [Link](https://www.amazon.com/dp/B072FVJ8JC/ref=twister_B078BQBCC3?_encoding=UTF8&th=1) |
+| Tara Stereo Camera |  1 | 299 | [Link](https://www.e-consystems.com/3D-USB-stereo-camera.asp) |
+| Leopard Imaging Mono Camera |  1 | 229 | [Link](https://leopardimaging.com/product/li-usb30-m021/) |
+| Intel Up Board |  1 | 159 | [Link](https://up-shop.org/up-boards/272-up-board.html#/113-up_board-atom_x5_z8350_4gb_ram_32gb_emmc_with_an_active_heatsink) |
+| Carbon Fiber |  1 | 30 | [Link](https://www.amazon.com/cncarbonfiber-200x300mm-Carbon-Laminate-Finish/dp/B07GCZXTCZ/ref=sr_1_3?keywords=200mm+x+300+x+2mm+carbon+fiber&qid=1561585744&s=gateway&sr=8-3) |
+| Pololu 5V 5A regulator |  1 | 15 | [Link](https://www.amazon.com/Pololu-Step-Down-Voltage-Regulator-D24V50F5/dp/B01M659ER2/ref=sr_1_1?keywords=D24V50F5&qid=1565028478&s=gateway&sr=8-1) |
+| WiFi Dongle |  1 | 14 | [Link](https://www.amazon.com/EDUP-ac600Mbps-Wireless-External-10-6-10-13/dp/B01CCMUN8C/ref=sr_1_6?crid=2149CVRE9S0RL&keywords=usb+wifi+dongle+antenna&qid=1561585941&s=gateway&sprefix=wifi+dongle+with+antenn%2Caps%2C123&sr=8-6) |
+| USB Cables |  2 | 8 | [Link](https://www.amazon.com/Seadream-Micro-B-Adapter-Samsung-Galaxy/dp/B01FTFA0BY/ref=sxbs_sxwds-stvp?keywords=usb+a+to+micro+usb+b+3+short+cable&pd_rd_i=B01FTFA0BY&pd_rd_r=015c493c-3ccf-4496-81e6-df377f8da513&pd_rd_w=f19Uy&pd_rd_wg=yXJbB&pf_rd_p=a6d018ad-f20b-46c9-8920-433972c7d9b7&pf_rd_r=VNAHG3J8C60M3B1MCDJJ&qid=1567036174&refinements=p_n_feature_eight_browse-bin%3A15562492011&rnid=15562489011&s=electronics) |
+| Bolts, Nuts and Standoffs  |  - | 25 | [Link1](https://www.amazon.com/Female-Thread-Standoff-Spacer-Pillar/dp/B07FZKCZQ5/ref=sr_1_4?keywords=nylon+standoff+m3+20mm&qid=1561577013&s=gateway&sr=8-4), [Link2](https://www.amazon.com/Adiyer-Metric-Screws-Assortment-Socket/dp/B07HF8PH1Y/ref=sr_1_1?keywords=m3+bolts+16+mm&qid=1567036862&s=gateway&sr=8-1), [Link3](https://www.amazon.com/Litorange-320PCS-Standoff-Assorted-Assortment/dp/B07D78PFQL/ref=sr_1_1?crid=3789B7B2R7H19&keywords=litorange+320pcs+m2+male+female+nylon&qid=1567037047&s=gateway&sprefix=litorange+320%2Caps%2C128&sr=8-1), [Link4](https://www.amazon.com/Kwokker-Pieces-Screws-Assortment-Storage/dp/B07K1DV93T/ref=sr_1_1?keywords=m2+bolts+black&qid=1567037209&s=gateway&sr=8-1) |
 
 
 ### Details on required Bolts, Nuts and Standoffs
@@ -34,14 +34,14 @@ PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera wi
 | M3 Nuts  |  4 |
 
 ### Tools and Miscellaneous Items Required
-- M2 and M3 Allen keys 
-- T5 Screwdriver
-- Electrical Tape
-- Kapton High Heat Insulation Tape
-- Hot Glue Gun with sticks
-- Soldering Iron with Solder 
-- 22 AWG Wire
-- Liquid Electrical Tape
+- [M2 and M3 Allen keys](https://www.amazon.com/HORUSDY-Wrench-Metric-30-Piece-0-7mm-10mm/dp/B075BZGJJK/ref=sxin_3_ac_d_rm?ac_md=2-2-YWxsZW4ga2V5IHNldCBtZXRyaWM%3D-ac_d_rm&crid=15U26GHBUJTIE&keywords=allen+key+set&pd_rd_i=B075BZGJJK&pd_rd_r=df5648de-7140-4907-a1c0-219867db27fd&pd_rd_w=J54eg&pd_rd_wg=NKUC8&pf_rd_p=404c4843-2c96-4d0d-a5fe-2b0598693e61&pf_rd_r=G4WWY2AK6JJB4S5A2HFP&qid=1568012010&s=gateway&sprefix=allen+keys%2Caps%2C185) 
+- [T5 Screwdriver](https://www.amazon.com/Nanch-Precision-Screwdriver-Smartphone-Electronics/dp/B00QZLV03O/ref=sr_1_23?crid=2TU1ZVB0LVV45&keywords=micro+screwdriver+bit+set&qid=1561587679&s=gateway&sprefix=screwdriver+bit+set+micro%2Caps%2C147&sr=8-23)
+- [Electrical Tape](https://www.amazon.com/Cambridge-Electrical-Black-Professional-Listed/dp/B0143LD8QY/ref=sr_1_5?keywords=electrical+tape&qid=1568012098&s=gateway&sr=8-5)
+- [Kapton High Heat Insulation Tape](https://www.amazon.com/Heat-Temperature-Resistant-Adhesive-Electric/dp/B00W3FAFP0/ref=sr_1_4?keywords=Kapton+Tape&qid=1565028318&s=gateway&sr=8-4)
+- [Hot Glue Gun with sticks](https://www.amazon.com/Gorilla-8401515-Hot-Glue-Sticks/dp/B07K798MK9/ref=sr_1_6?keywords=hot+glue+gun&qid=1561587451&s=gateway&sr=8-6)
+- [Soldering Iron with Solder](https://www.amazon.com/Weller-WE1010NA-Digital-Soldering-Station/dp/B077JDGY1J/ref=sr_1_1_sspa?keywords=weller+soldering+station&qid=1568012414&s=gateway&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExQUZPTTUwUURHRlBPJmVuY3J5cHRlZElkPUEwODk2Nzk4MlNCNTlEREdIQVE3MSZlbmNyeXB0ZWRBZElkPUEwNDExNTc1MkpETE1GSURUWVhONSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) 
+- [22 AWG Wire](https://www.amazon.com/65-6ft-Extension-JACKYLED-Strips-Single/dp/B00QTCBZ4I/ref=sr_1_6?keywords=22+awg+wire&qid=1568012452&s=gateway&sr=8-6)
+- [Liquid Electrical Tape](https://www.amazon.com/Gardner-Bender-07315001126-LTB-400-Electrical/dp/B000FPAN2K/ref=sr_1_3?crid=25BBHDF4HPIDA&keywords=liquid+electrical+tape&qid=1568012474&s=gateway&sprefix=liquid+eletric+%2Caps%2C246&sr=8-3)
 
 ## Where to get watercut and 3D printing done?
 
@@ -202,3 +202,6 @@ Now, put the GPS unit back on.
 
 40. Congratulations! the hardware setup for the PRGHusky is now complete. Now proceed to the software setup. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/48.png" width="480"> 
+
+
+MODIFY HARDWARE!!!!
