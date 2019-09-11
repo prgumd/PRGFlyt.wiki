@@ -179,10 +179,13 @@ Once the camera is mounted, it should look something like this:
 29. Screw the camera to the base. Be careful and tighten each screw a few turns and rotate the sequence. Do not try to tighten one screw at a time completetly, this will break the camera PCB and the mount. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/37.png" width="480">
 
-30. Now, let's do a flight test of our "almost" complete PRG Husky. 
+31. Download the CAD files from here and get 4 copies of the landing legs 3D printed in any material of your liking, we suggest ONYX. Attach the landing legs using 2 x 16 mm M2 bolts and nuts per leg. 
+<img src="Images/PRGHusky/PRGHuskyAssembly/49.png" width="480">
+
+32. Now, let's do a flight test of our "almost" complete PRG Husky. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/38.png" width="480">
 
-31. Go to your app store (apple store for iOS or google play store for andoroid) on your phone and download the Parrot Free Flight Pro app. 
+33. Go to your app store (apple store for iOS or google play store for andoroid) on your phone and download the Parrot Free Flight Pro app. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/39.png" width="480">
 
 Now, switch on your PRG Husky in a netted area, connect to the parrot's WiFi on your phone and open the free flight app. Fly the PRG Husky around in Video mode (don't use sport mode just yet as it can make the quadrotor unstable due to all the added weight). Test for movement in all axes (front and back, up and down, left and right). Make sure all the movement work as expected. PRG Husky will not be as stable as bebop was because we haven't tuned the gains yet. Do not worry as long as it's not crashing. 
@@ -191,31 +194,31 @@ A sample flight test video is shown below:
 
 ADD VIDEO!!!!
 
-32. Now, let's add the power supply for our Intel Up Board. Before proceeding, disconnect the battery (THIS IS IMPORTANT!). Start by removing the screws which connects the GPS unit to the bebop motherboard. Again be gentle as the ribbon cable connecting the GPS unit is very very sensitive and hard to source.
+34. Now, let's add the power supply for our Intel Up Board. Before proceeding, disconnect the battery (THIS IS IMPORTANT!). Start by removing the screws which connects the GPS unit to the bebop motherboard. Again be gentle as the ribbon cable connecting the GPS unit is very very sensitive and hard to source.
 <img src="Images/PRGHusky/PRGHuskyAssembly/40.png" width="480">
 
-33. We need to solder 22 AWG wires for the battery terminals. Be careful and solder quickly as the terminals tend to melt if exposed to heat for a long time. Here, we use a red wire for positive terminal and a black wire for negative terminal for better color coding. Intertwine the battery wires to reduce capacitance. Knot the wires onto the metal bracket for reducing stress on wires in-case of a crash. Use liquid electical tape to insulate the terminals.
+35. We need to solder 22 AWG wires for the battery terminals. Be careful and solder quickly as the terminals tend to melt if exposed to heat for a long time. Here, we use a red wire for positive terminal and a black wire for negative terminal for better color coding. Intertwine the battery wires to reduce capacitance. Knot the wires onto the metal bracket for reducing stress on wires in-case of a crash. Use liquid electical tape to insulate the terminals.
 <img src="Images/PRGHusky/PRGHuskyAssembly/41.png" width="480"> 
 
 Now, put the GPS unit back on.
 
-34. The pololu 5V 5A regulator takes in the battery voltage and gives out regulated 5V at a maximum of 5A. Solder the wires from the battery to the Vin ports. Be careful of the polarity. 
+36. The pololu 5V 5A regulator takes in the battery voltage and gives out regulated 5V at a maximum of 5A. Solder the wires from the battery to the Vin ports. Be careful of the polarity. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/42.png" width="480"> 
 
-35. Now, use the barrel jack connector and connect it to the Vout ports. The positive of the barrel jack is the inside part and the jacket of the barrel jack is the negative/ground.
+37. Now, use the barrel jack connector and connect it to the Vout ports. The positive of the barrel jack is the inside part and the jacket of the barrel jack is the negative/ground.
  <img src="Images/PRGHusky/PRGHuskyAssembly/43.png" width="480"> 
 
-36. Insulate the bottom part of the pololu regulator with Kapton tape (usage of regular electrical tape here is NOT recommended if you are planning to run computationally heavy stuff on the Up board). Use liquid electical tape to insulate the solder joints.   
+38. Insulate the bottom part of the pololu regulator with Kapton tape (usage of regular electrical tape here is NOT recommended if you are planning to run computationally heavy stuff on the Up board). Use liquid electical tape to insulate the solder joints.   
 <img src="Images/PRGHusky/PRGHuskyAssembly/44.png" width="480"> 
 
-37. Secure the pololu regulator to the Husky frame using electrical tape. 
+39. Secure the pololu regulator to the Husky frame using electrical tape. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/45.png" width="480"> 
 
-38. Plug in a charged battery back in and then plug the barrel jack to the Intel Up board. The blue light should light up and the fan should spin if everything was done correctly. 
+40. Plug in a charged battery back in and then plug the barrel jack to the Intel Up board. The blue light should light up and the fan should spin if everything was done correctly. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/46.png" width="480"> 
 
-39. Now plug in the USB cables to the cameras and the WiFi module. 
+41. Now plug in the USB cables to the cameras and the WiFi module. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/47.png" width="480"> 
 
-40. Congratulations! the hardware setup for the PRGHusky is now complete. Now proceed to the [software setup](PRGHuskySW). 
+42. Congratulations! the hardware setup for the PRGHusky is now complete. Now proceed to the [software setup](PRGHuskySW). 
 <img src="Images/PRGHusky/PRGHuskyAssembly/48.png" width="480"> 
