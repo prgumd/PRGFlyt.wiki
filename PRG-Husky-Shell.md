@@ -93,6 +93,40 @@ vi /bin/updater/dgwl.txt
 Check the version using `FreeFlight Pro` android/iOS app. It will ask you to update the firmware using the mobile application. **DO NOT UPGRADE THE FIRMWARE using your phone**.
 **
 
+
+# Testing your first flight:
+1. Connect to Bebop 2 Wifi
+
+2. `roscore`
+
+3. `roslaunch bebop_driver bebop_node.launch`
+
+4. Use the following commands to do specific tasks:
+Takeoff:
+``rostopic pub --once /bebop/takeoff std_msgs/Empty``
+Land:
+``rostopic pub --once /bebop/land std_msgs/Empty``
+Movement:
+```
+rostopic pub --once /bebop/cmd_vel geometry_msgs/Twist "linear:
+  x: 0.0
+  y: 0.0
+  z: 0.0
+angular:
+  x: 0.0
+  y: 0.0
+  z: 0.0" 
+```
+Change values of x,y,z as needed.
+
+
+5. To enable camera without stabilization
+```
+~/bebop_ws/./video_stabil.sh
+```
+**
+
+
 Once the firmware is finished, let's edit the tuning parameters: 
 - To enter the shell of the Parrot Bebop 2, follow instruction 3 and 4 from above.
 
@@ -104,3 +138,4 @@ In `/etc/colibry/common`, you will find files:
 
 that you would need to edit the tuning parameters of your PRG Husky.
 
+Feel free to read through the [Unofficial Bebop Hacking Guide](http://fargesportfolio.com/wp-content/uploads/2017/01/BebopHackingGuide.pdf) for more.
