@@ -128,7 +128,7 @@ The front legs house the WiFi antenna, be gentle and slide the antenna out. Then
 15. Pop the bushings out. We'll need these soon.
 <img src="Images/PRGHusky/PRGHuskyAssembly/20.png" width="480">
 
-16. Assuming that you've downloaded these CAD files and got them water cut following the instructions given here, let's proceed to the next step. Assemble the PRG Husky frame. You'll need a 12 mm M3 screw, 3 x 20 mm M3 M-F Nylon stand offs per arm. 
+16. Assuming that you've downloaded [these CAD files](https://drive.google.com/open?id=1-gLSbb3okbUfC8rDvguiK2fusa7k1nGE) and got them water cut following the instructions given here, let's proceed to the next step. Assemble the PRG Husky frame. You'll need a 12 mm M3 screw, 3 x 20 mm M3 M-F Nylon stand offs per arm. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/21.png" width="480">
 
 The assembled frame should look like this (place the arms on top, the side where stand offs will be used):
@@ -140,13 +140,13 @@ The assembled frame should look like this (place the arms on top, the side where
 18. Mount the bebop 2 motors onto the Husky. Note that the orientation of motors is the same as that of the bebop 2 which is opposite of the convention. When looking from the top (not shown in image) top right and bottom left motors are clockwise and vice-versa. You'll need 3 x 6 mm M2 screws and 3 x 2 nuts for each motor. Feel free to use a 4 mm M2 screw if you have one (you won't need the scews in this case). Also, note that when you connect the motor cables back, the back side motors are criss crossed in connection, i.e., right side connection goes to the left side motor and so on. However, the front side motots are direct, i.e.,  right side connection goes to the right side motor. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/24.png" width="480">
 
-19. Now, let's mount the mono camera to the base. Download this CAD file and get it 3D printed in any material of your liking, we suggest ONYX. You'll need 2 x 16 mm M3 screws and 2 M3 nuts.
+19. Now, let's mount the mono camera to the base. Download [this CAD file](https://drive.google.com/open?id=1T3iN2jPZUW63cB1u6IvncAOe4b_T6O8g) and get it 3D printed in any material of your liking, we suggest ONYX. You'll need 2 x 16 mm M3 screws and 2 M3 nuts.
 <img src="Images/PRGHusky/PRGHuskyAssembly/25.png" width="480">
 
 Once the camera is mounted, it should look something like this:
 <img src="Images/PRGHusky/PRGHuskyAssembly/26.png" width="480">
 
-20. Now, let's mount the stereo camera. Start by removing the Tara stereo camera from it's base. Note that THIS WILL VOID YOUR TARA'S WARRANTY. Now, download this CAD file and get it 3D printed in any material of your liking, we suggest ONYX. 
+20. Now, let's mount the stereo camera. Start by removing the Tara stereo camera from it's base. Note that THIS WILL VOID YOUR TARA'S WARRANTY. Now, download [this CAD file](https://drive.google.com/open?id=1VedNzW0OnD1R4_IF8PuoEiTCml54Ecqh) and get it 3D printed in any material of your liking, we suggest ONYX. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/27.png" width="480">
 
 21. Now, add mounting screwws to the 3D printed Tara mount. You'll need 3 x 12 mm M2 screws and 3 nuts (1 per screw). 
@@ -167,19 +167,19 @@ Once the camera is mounted, it should look something like this:
 26. Attach the antenna and secure the antenna to the base with electrical tape.
 <img src="Images/PRGHusky/PRGHuskyAssembly/33.png" width="480">
 
-26. Download the CAD file from here and get it 3D printed in any material of your liking, we suggest ONYX. Now, mount the Intel Up board to it's 3D printed bracket using 4 x 6 mm M2 screws and nuts. 
+26. Download the [CAD file from here](https://drive.google.com/open?id=1_tArzeUhIMuVVfqikfPFipA13dr-jtlq) and get it 3D printed in any material of your liking, we suggest ONYX. Now, mount the Intel Up board to it's 3D printed bracket using 4 x 6 mm M2 screws and nuts. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/34.png" width="480">
 
 27. Secure the bracket onto the M3 nylon spacers on the PRG Husky and secure them with 4 x 6 mm M3 F-F Nylon standoffs.
 <img src="Images/PRGHusky/PRGHuskyAssembly/35.png" width="480">
 
-28. Remove the original brass spacers and screws from the leopard imaging camera. The download this CAD file and get it 3D printed in any material of your liking, we suggest ONYX. Now, use 4 x 20 mm M2 screws to attach the mono camera casing to the camera. 
+28. Remove the original brass spacers and screws from the leopard imaging camera. The download [this CAD file](https://drive.google.com/open?id=1oLnFmpM4XLtRPCOqyL4J2--rFFlKRlaB) and get it 3D printed in any material of your liking, we suggest ONYX. Now, use 4 x 20 mm M2 screws to attach the mono camera casing to the camera. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/36.png" width="480">
 
 29. Screw the camera to the base. Be careful and tighten each screw a few turns and rotate the sequence. Do not try to tighten one screw at a time completetly, this will break the camera PCB and the mount. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/37.png" width="480">
 
-31. Download the CAD files from here and get 4 copies of the landing legs 3D printed in any material of your liking, we suggest ONYX. Attach the landing legs using 2 x 16 mm M2 bolts and nuts per leg. 
+31. Download the [CAD files from here](https://drive.google.com/open?id=1Rq46_PchOgWrGrtsRlBKVREe4B2mpOnG) and get 4 copies of the landing legs 3D printed in any material of your liking, we suggest ONYX. Attach the landing legs using 2 x 16 mm M2 bolts and nuts per leg. 
 <img src="Images/PRGHusky/PRGHuskyAssembly/49.png" width="480">
 
 32. Now, let's do a flight test of our "almost" complete PRG Husky. 
