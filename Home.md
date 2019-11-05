@@ -56,7 +56,7 @@ PRGFlyt would not have been possible without the awesome open-source and open-ha
 
 
 
-<! -- 1. Hardware Setup <br>
+<!-- 1. Hardware Setup <br>
     1.1. [PRGHusky](PRGHuskyHW)<br>
 2. Software Setup <br>
     2.1. [Ubuntu Setup](UbuntuSetup)<br>
