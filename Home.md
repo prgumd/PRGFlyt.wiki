@@ -23,9 +23,9 @@ Note that each quadrotor can be built with different autopilot softwares and eac
 
 | Autopilot Software	|      Name Suffix     | 
 |----------|-------------  |
-| Alpha or $$\alpha$$ | [Ardupilot](http://ardupilot.org) |
-| Beta or $$\beta$$ | [Betaflight](https://betaflight.com/) |
-| Gamma or $$\gamma$$ | [Parrot Bebop 2](https://www.parrot.com/us/drones/parrot-bebop-2) | 
+| [Ardupilot](http://ardupilot.org) | Alpha or $$\alpha$$ | 
+| [Betaflight](https://betaflight.com/) | Beta or $$\beta$$ |
+| [Parrot Bebop 2](https://www.parrot.com/us/drones/parrot-bebop-2) | Gamma or $$\gamma$$ | 
 
 
 
