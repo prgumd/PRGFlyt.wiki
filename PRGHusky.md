@@ -1,8 +1,10 @@
 # Hardware and Software Setup for the PRGHusky
 
 ## Table of Contents
+Notes about Husky dog
 - [1. PRGHusky Configuration](#config)
-- [3.PRGHuskyGamma](#prghuskygamma)
+- [2. What Is PRGHuskyAlpha?](#prghuskyalpha)
+- [3. What Is PRGHuskyGamma?](#prghuskygamma)
 	- [3.1. Bill Of Materials](#bomgamma)
 		- [3.1.1. Details On Required Bolts, Nuts and Standoffs](#boltsgamma)
 		- [3.1.2. Tools And Miscellaneous Items Required](#toolsgamma)
@@ -16,13 +18,20 @@ PRGHusky comes in the following configurations (Click on the name for hardware a
 
 | Config 	|   Autopilot Software        | 
 |----------|-------------  | 
-|PRGHuskyAlpha |  [Ardupilot](http://ardupilot.org)  |
-| PRGHuskyGamma | [Parrot Bebop 2](https://www.parrot.com/us/drones/parrot-bebop-2) |
+| [PRGHuskyAlpha](#prghuskyalpha) |  [Ardupilot](http://ardupilot.org)  |
+| [PRGHuskyGamma](#prghuskygamma) | [Parrot Bebop 2](https://www.parrot.com/us/drones/parrot-bebop-2) |
 
-## 3. What Is PRG Husky?
+## 2. What Is PRGHuskyAlpha?
+<a name="prghuskyalpha"/>
+
+PRGHuskyAlpha is a 360 size standard quadrotor built from scratch using the Ardupilot based flight controllers. 
+
+
+
+## 3. What Is PRGHuskyGamma?
 <a name="prghuskygamma"/>
 
-PRGHusky is a modified Bebop 2 quadrotor mated to a down-facing stereo camera with an IMU, a front facing monocular camera and an Intel Up computing board. It was originally designed for use in [ENAE 788M: Hands-on autonomous aerial robotics](http://prg.cs.umd.edu/enae788m) course at University of Maryland, College Park. 
+PRGHuskyGamma is a modified Bebop 2 quadrotor mated to a down-facing stereo camera with an IMU, a front facing monocular camera and an Intel Up computing board. It was originally designed for use in [ENAE 788M: Hands-on autonomous aerial robotics](http://prg.cs.umd.edu/enae788m) course at University of Maryland, College Park. 
 
 ## 3.1. Bill Of Materials
 <a name="bomgamma"/>
