@@ -10,6 +10,7 @@ PRGFlyt is an AI based indoor quadrotor autonomy framework for accomplishing var
 
 ## Hardware Naming Conventions
 All our hardware platforms are named after dog breeds with the names representing the size of the quadrotor. The following tables provides the name and size/weight of the quadrotor. Click on the name for visiting the corresponding page. 
+
 | Name     |      Motor to Motor Length        |  Max. Weight | 
 |----------|-------------  |------ | 
 | PRGWhippet | 110 - 160 mm | 300 g| 
