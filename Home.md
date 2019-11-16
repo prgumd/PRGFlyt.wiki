@@ -15,7 +15,7 @@ All our hardware platforms are named after dog breeds with the names representin
 |----------|-------------  |------ | 
 | PRGWhippet | 110 - 160 mm | 300 g| 
 | PRGCorgi | 180 - 210 mm | 700 g| 
-| PRGHusky | 250 - 360 mm | 1300 g |
+| [PRGHusky](PRGHusky.md) | 250 - 360 mm | 1300 g |
 | PRGLabrador | 450 - 500 mm | 2000 g |
 | PRGMastiff | >= 650 mm | 3500 g |
 
