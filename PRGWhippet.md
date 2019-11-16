@@ -61,9 +61,7 @@ Note that the above table represents the Bill Of Materials for the best performa
 
 A cost effective motor + ESC combo will be to use EMAX RS1306B 4000KV Motors with a DYS 4In1 BLHeli_S ESC (not that this ESC is ot BLHeli_32). The smoothest performance will be obtained using any T-Motor motor with the T-Motor 45A ESC.
 
-```diff
-- Also note that, [EMAX Bullet Series of ESCs](https://emaxmodel.com/electronics.html/esc/bullet-series-esc.html) have some problems working with various autopilots and it is highly recommended to avoid them.
-```
+**Also note that, [EMAX Bullet Series of ESCs](https://emaxmodel.com/electronics.html/esc/bullet-series-esc.html) have some problems working with various autopilots and it is highly recommended to avoid them.**
 
 
 ### 3.1.1. Details On Required Bolts, Nuts and Standoffs
