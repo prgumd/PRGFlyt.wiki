@@ -54,7 +54,7 @@ Note that the above table represents the Bill Of Materials for the best performa
 
 
 | Item     		|      Qty        |  Price/Item (USD) | Cost (USD) |  Sourcing Link(s) |
-|----------|-------------  |------ | ------ | ------ | ------ |
+|----------|-------------  |------ | ------ | ------ | 
 | DYS 4In1 BLHeli_S ESC | 1 | 39 | 39 | [Link](https://www.getfpv.com/dys-f20a-4-in-1-esc-blheli-s-dshot.html) |
 | Lumenier 35A 4In1 ESC |  1 | 60 | 60 | [Link](https://www.getfpv.com/lumenier-blheli-32-35a-4-in-1-esc-2-4s-w-bec-3a-12v-1a-5v-dshot-1200.html) |
 | T-Motor F45A BLHeli_32 4In1 ESC | 1 | 64 | 64 | [Link](https://www.getfpv.com/t-motor-f45a-3-6s-blheli-32-4-in-1-esc.html) |
