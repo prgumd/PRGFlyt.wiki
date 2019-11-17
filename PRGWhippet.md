@@ -151,7 +151,7 @@ Now, open the Betaflight configurator chrome app, it should say DFU on the top r
 
 Now, select the correct board ``KakuteF7``, check ``Full chip erase`` and click on ``Load Firmware [Local]`` on the bottom right corner as shown below (Image Credits: OscarLiang.com). Then select the ``arducopter_with_bl.hex`` file we downloaded before.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU2.png" width="480"> 
+<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU2.jpg" width="480"> 
 
 The click on ``Flash Firmware`` once the loading is complete. Wait for the firmware to complete flashing. 
 
