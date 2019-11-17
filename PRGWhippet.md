@@ -114,7 +114,15 @@ The first step is the bare minimum to fly a manual quadrotor. This is similar to
 
 <img src="Images/PRGWhippet/Alpha/HWAssembly/1.png" width="480"> 
 
-Once the aforementioned connections are made, please follow the instructions in Section 2.4.1.1. and setup the Ardupilot with the bootloader.
+Once the aforementioned connections are made, please follow the instructions in Sections [2.4.1.1](#bl) to [2.4.1.3](#calib).
+
+Now assuming you have a stable manually flying quadrotor, now it's time to get into some autonomy. First step is to hold altitude using a TFMini Lidar. The TFMini is connected to the KakuteF7AIO using a serial connection as shown below.
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/2.png" width="480"> 
+
+Now, go to Section [2.4.1.4](#althold) for software setup instructions.
+
+
 
 ### 2.3.2. Hardware Assembly
 <a name="hw"/>
@@ -178,6 +186,40 @@ Once all the motors are in the correct order and they spin in the correct direct
 
 #### 2.4.1.4. AltHold Mode
 <a name="althold"/>
+Go back to Section [2.3.1](#wiring) for the wiring diagram to connect the TFMini Lidar, which we'll use to hold altitude. Set the following parameters to start using TFMini (Use the search bar in ``Full Parameter List`` tab in ``CONFIG\TUNING`` tab in Mission Planner). Here we connected the TFMini to ``UART2``, please adapt the ``SERIAL`` number if you changed the ``UART`` port.
+
+| Parameter     		|      Value        |  
+|----------|-------------  |
+| ``SERIAL2_PROTOCOL`` | 9 |
+| ``SERIAL2_BAUD`` | 115 |
+| ``RNGFND1_TYPE`` or ``RNGFND_TYPE`` | 20 |
+| ``RNGFND1_MIN_CM`` or ``RNGFND_MIN_CM`` | 30 |
+| ``RNGFND1_MAX_CM`` or ``RNGFND_MAX_CM`` | 1000 (indoors) or 600 (outdoors) |
+| ``RNGFND1_GNDCLEAR `` or ``RNGFND_GNDCLEAR `` | 10 (distance of sensor from ground when vehicle is landed) |
+
+Restart your flight-controller by power cycling and disconnecting the USB cable. You should see the ``sonarrange`` values changing in ``Status`` tab of Mission Planner when you move the vehicle/TFMini. 
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/TFMiniMissionPlanner.jpg
+" width="480"> 
+
+Note that to have quick access to this parameter you can right click on the numbers in the ``quick access tab`` in Mission Planner and change the number or rows and columns as shown below.
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/QuickAccessMissionPlanner.png
+" width="480"> 
+
+The double click any icon and check the parameter you want to be displayed there as shown below.
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/SonarRangeMissionPlanner.png
+" width="480"> 
+
+Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHold as shown below.
+
+- Enable Flight Mode switch
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/mp_setup_flight_mode.png
+" width="480">
+
+
 
 #### 2.4.1.5. (Optional) Fine-tune PIDs using Autotune
 <a name="autotune"/>
