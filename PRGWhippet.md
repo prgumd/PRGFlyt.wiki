@@ -173,8 +173,7 @@ Now, test the motors following the instructions [here](http://ardupilot.org/copt
 
 If any of the motors spin in the wrong direction, i.e., opposite to the one shown below, swap any two of the three wires for that particular motor which connect to the ESC. 
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/APMMotorLayout.jpg
-" width="480"> 
+<img src="Images/PRGWhippet/Alpha/HWAssembly/APMMotorLayout.jpg" width="480"> 
 
 Once all the motors are in the correct order and they spin in the correct direction, calibrate the ESCs by following the instructions [here](http://ardupilot.org/copter/docs/esc-calibration.html).
 
@@ -186,6 +185,7 @@ Once all the motors are in the correct order and they spin in the correct direct
 
 #### 2.4.1.4. AltHold Mode
 <a name="althold"/>
+
 Go back to Section [2.3.1](#wiring) for the wiring diagram to connect the TFMini Lidar, which we'll use to hold altitude. Set the following parameters to start using TFMini (Use the search bar in ``Full Parameter List`` tab in ``CONFIG\TUNING`` tab in Mission Planner). Here we connected the TFMini to ``UART2``, please adapt the ``SERIAL`` number if you changed the ``UART`` port.
 
 | Parameter     		|      Value        |  
@@ -199,25 +199,21 @@ Go back to Section [2.3.1](#wiring) for the wiring diagram to connect the TFMini
 
 Restart your flight-controller by power cycling and disconnecting the USB cable. You should see the ``sonarrange`` values changing in ``Status`` tab of Mission Planner when you move the vehicle/TFMini. 
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/TFMiniMissionPlanner.jpg
-" width="480"> 
+<img src="Images/PRGWhippet/Alpha/HWAssembly/TFMiniMissionPlanner.jpg" width="480"> 
 
 Note that to have quick access to this parameter you can right click on the numbers in the ``quick access tab`` in Mission Planner and change the number or rows and columns as shown below.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/QuickAccessMissionPlanner.png
-" width="480"> 
+<img src="Images/PRGWhippet/Alpha/HWAssembly/QuickAccessMissionPlanner.png" width="480"> 
 
 The double click any icon and check the parameter you want to be displayed there as shown below.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/SonarRangeMissionPlanner.png
-" width="480"> 
+<img src="Images/PRGWhippet/Alpha/HWAssembly/SonarRangeMissionPlanner.png" width="480"> 
 
 Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHold as shown below.
 
 - Enable Flight Mode switch
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/mp_setup_flight_mode.png
-" width="480">
+<img src="Images/PRGWhippet/Alpha/HWAssembly/mp_setup_flight_mode.png" width="480">
 
 
 
