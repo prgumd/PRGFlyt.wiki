@@ -135,6 +135,7 @@ Now, go to Section [2.4.1.4](#althold) for software setup instructions.
 
 #### 2.4.1.1. Flashing Firmware with Bootloader
 <a name="bl"/>
+
 Download the arducopter firmware with bootloader ``arducopter_with_bl.hex`` from [here](http://firmware.ardupilot.org/Copter/stable-3.6.11/KakuteF7/). Any version should ideally work, but the suggested version is 3.6.11 as currently it is tested and the latest stable version. 
 
 To flash the arducopter firmware with bootloader you need to download the Betaflight configurator chrome app from [here](https://chrome.google.com/webstore/detail/betaflight-configurator/kdaghagfopacdngbohiknlhcocjccjao?hl=en). You'll need Google Chrome web browser for this step. If you don't have Google Chrome, please download it from [here](https://www.google.com/chrome/).
