@@ -13,6 +13,8 @@ Notes about Whippet dog
 		- [2.3.2. Hardware Assembly](#hw)
 	- [2.4. Software Setup](#setup)
 		- [2.4.1. ArduPilot Setup](#ardu)
+			- [2.4.1.1. Flashing Firmware with Bootloader](#bl)
+			- [2.4.1.2. Calibration with Arducopter](#calib)
 		- [2.4.2. Up Board Setup](#up)
 	- [2.5. Autonomous Trajectory Following](#trajfollow)
 
@@ -28,7 +30,7 @@ PRGWhippet comes in the following configurations (Click on the name for hardware
 ## 2. What Is PRGWhippetAlpha?
 <a name="prgwhippetalpha"/>
 
-PRGWhippetAlpha is a 110-160 size nano quadrotor built from scratch using the Ardupilot based flight controllers. 
+PRGWhippetAlpha is a 110-160 size nano quadrotor built from scratch using the Ardupilot based flight controllers for indoor autonomy using on-board sensing and computation. 
 
 
 ## 2.1. Bill Of Materials
@@ -106,6 +108,13 @@ For University of Maryland, College Park students use Terrapin Works service and
 
 ### 2.3.1. Wiring Instructions
 <a name="wiring"/>
+Wiring for the PRGWhippetAlpha is divided into three steps, these three steps help diagnose the hardware problems early. 
+
+The first step is the bare minimum to fly a manual quadrotor. This is similar to a racing quadrotor. This step should help obtain a basic tune before trying out any autonomy functionality.
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/1.png" width="480"> 
+
+Once the aforementioned connections are made, please follow the instructions in Section 2.4.1.1. and setup the Ardupilot with the bootloader.
 
 ### 2.3.2. Hardware Assembly
 <a name="hw"/>
@@ -116,6 +125,67 @@ For University of Maryland, College Park students use Terrapin Works service and
 ### 2.4.1. ArduPilot Setup
 <a name="ardu"/>
 
+#### 2.4.1.1. Flashing Firmware with Bootloader
+<a name="bl"/>
+Download the arducopter firmware with bootloader ``arducopter_with_bl.hex`` from [here](http://firmware.ardupilot.org/Copter/stable-3.6.11/KakuteF7/). Any version should ideally work, but the suggested version is 3.6.11 as currently it is tested and the latest stable version. 
+
+To flash the arducopter firmware with bootloader you need to download the Betaflight configurator chrome app from [here](https://chrome.google.com/webstore/detail/betaflight-configurator/kdaghagfopacdngbohiknlhcocjccjao?hl=en). You'll need Google Chrome web browser for this step. If you don't have Google Chrome, please download it from [here](https://www.google.com/chrome/).
+
+Now, follow the instructions from the [offical Kakute F7 AIO Manual](http://www.holybro.com/manual/Holybro_Kakute_F7_AIO_Manual.pdf) to install the drivers for your particular operating system. Though Windows is the hardest to get to work, we suggest using Windows since it had the most stable performance in our experience. 
+
+Now, press and hold the DFU button as shown below on the Kakute F7AIO while you plug in the USB to your computer. 
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU.png" width="480"> 
+
+Now, open the Betaflight configurator chrome app, it should say DFU on the top right corner as shown below. If this is not the case, follow the previous steps again carefully.
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU1.png" width="480"> 
+
+Now, select the correct board ``KakuteF7``, check ``Full chip erase`` and click on ``Load Firmware [Local]`` on the bottom right corner as shown below (Image Credits: OscarLiang.com). Then select the ``arducopter_with_bl.hex`` file we downloaded before.
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU2.png" width="480"> 
+
+The click on ``Flash Firmware`` once the loading is complete. Wait for the firmware to complete flashing. 
+
+If you have done all the previous steps correctly, the flight controller should show a COM port on the top right. The COM port will have different names based on the operating system you are on. Now, proceed to the next step if everything worked else repeat previous steps.
+
+
+#### 2.4.1.2. Calibration with Arducopter
+<a name="calib"/>
+Download Mission Planner for Windows from [here](http://ardupilot.org/planner/docs/mission-planner-installation.html). Note that this is officially supported on Windows for now. However, many people have gotten it to work on Linux, more details about this can be found [here](https://discuss.ardupilot.org/t/running-mission-planner-on-linux/19100).
+
+Now, follow the steps [here](http://ardupilot.org/copter/docs/common-accelerometer-calibration.html) to calibrate your accelerometer. 
+
+Now, follow the steps [here](http://ardupilot.org/copter/docs/common-rc-transmitter-flight-mode-configuration.html) to calibrate your RC transmitter after binding with your reciever. 
+
+#### 2.4.1.3. Motor Test and first flight
+<a name="calib"/>
+
+Now, test the motors following the instructions [here](http://ardupilot.org/copter/docs/connect-escs-and-motors.html#checking-the-motor-numbering-with-the-mission-planner-motor-test), if the order is wrong, please verify the motor connections for your ESC (the connections shown in our diagram in [Section 2.4.1.1](#bl) are for Lumenier 35A 4in1 ESC). 
+
+If any of the motors spin in the wrong direction, i.e., opposite to the one shown below, swap any two of the three wires for that particular motor which connect to the ESC. 
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/APMMotorLayout.jpg
+" width="480"> 
+
+Once all the motors are in the correct order and they spin in the correct direction, calibrate the ESCs by following the instructions [here](http://ardupilot.org/copter/docs/esc-calibration.html).
+
+
+- Load params. (resets your calibration, sets up serial and stuff).
+- Test directions transmitter swap. TRPY order. Change order here http://ardupilot.org/copter/docs/common-rcmap.html
+- Now, go to an open area outdoor or a netted area indoor for your first flight test. 
+- Tune in Acro mode.
+
+#### 2.4.1.4. AltHold Mode
+<a name="althold"/>
+
+#### 2.4.1.5. (Optional) Fine-tune PIDs using Autotune
+<a name="autotune"/>
+
+#### 2.4.1.5. FlowHold Mode
+<a name="flowhold"/>
+
+- Current problems with Loiter, PosHold.
 
 ### 2.4.2. Up Board Setup
 <a name="up"/>
