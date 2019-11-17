@@ -122,7 +122,14 @@ Now assuming you have a stable manually flying quadrotor, now it's time to get i
 
 Now, go to Section [2.4.1.4](#althold) for software setup instructions.
 
+Now, we have AltHold working perfectly, i.e., the vehicle can hold altitude on it's own using the feedback from the TFMini. Next, we want to hold position in full 3D as well. For this we will need to connect the PX4Flow sensor. In our experience, [PX4Flow v1.3.1 from Hobbypower](https://www.amazon.com/Hobbypower-PX4FLOW-Optical-PIXHAWK-Control/dp/B01FJVF1QM/ref=asc_df_B01FJVF1QM/?tag=hyprod-20&linkCode=df0&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016&psc=1&tag=&ref=&adgrpid=61059095029&hvpone=&hvptwo=&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016) worked the best. 
 
+
+Connect the PX4Flow as shown below.
+
+<img src="Images/PRGWhippet/Alpha/HWAssembly/3.png" width="480"> 
+
+Now, go to Section [2.4.1.6](#flowhold) for software setup instructions.
 
 ### 2.3.2. Hardware Assembly
 <a name="hw"/>
@@ -178,7 +185,33 @@ If any of the motors spin in the wrong direction, i.e., opposite to the one show
 
 Once all the motors are in the correct order and they spin in the correct direction, calibrate the ESCs by following the instructions [here](http://ardupilot.org/copter/docs/esc-calibration.html).
 
+Now, change the following parameters so that you start off with a reasonably stable quadrotor and hopefully will not crash.
 
+
+| Parameter     		|      Value        |  Notes |
+|----------|-------------  | -------------  |
+| `ATC_ANG_RLL_P` | 12.0 | Stabilize Roll (Error to Rate) |
+| `ATC_ANG_PIT_P` | 12.0 | Stabilize Pitch (Error to Rate) |
+| `ATC_ANG_YAW_P` | 6.0 | Stabilize Yaw (Error to Rate) |
+| `ATC_RAT_RLL_P` | 0.145 | Roll Rate Controller P Gain |
+| `ATC_RAT_RLL_I` | 0.145 | Roll Rate Controller I Gain |
+| `ATC_RAT_RLL_D` | 0.003 | Roll Rate Controller D Gain |
+| `ATC_RAT_PIT_P` | 0.145 | Pitch Rate Controller P Gain |
+| `ATC_RAT_PIT_I` | 0.145 | Pitch Rate Controller I Gain |
+| `ATC_RAT_PIT_D` | 0.003 | Pitch Rate Controller D Gain |
+| `ATC_RAT_YAW_P` | 0.19 | Yaw Rate Controller P Gain |
+| `ATC_RAT_YAW_I` | 0.019 | Yaw Rate Controller I Gain |
+| `ATC_RAT_YAW_D` | 0 | Yaw Rate Controller D Gain |
+| `ATC_RAT_RLL_FILT` | 20 | Roll Rate Controller Filter Frequency |
+| `ATC_RAT_PIT_FILT` | 20 | Pitch Rate Controller Filter Frequency |
+| `ATC_RAT_YAW_FILT` | 2 | Yaw Rate Controller Filter Frequency |
+| `ATC_RAT_RLL_IMAX` | 0.5 | Roll Rate Controller Filter I gain maximum |
+| `ATC_RAT_PIT_IMAX` | 0.5 | Pitch Rate Controller Filter I gain maximum |
+| `ATC_YAW_PIT_IMAX` | 0.2 | Yaw Rate Controller Filter I gain maximum |
+| `SCHED_LOOP_RATE ` | 800 | Main Control Loop Frequency |
+| `INS_GYRO_FILTER` | 600 | Filter Cutoff Frequency for Gyroscopes |
+
+- Soft-mounting
 - Load params. (resets your calibration, sets up serial and stuff).
 - Test directions transmitter swap. TRPY order. Change order here http://ardupilot.org/copter/docs/common-rcmap.html
 - Now, go to an open area outdoor or a netted area indoor for your first flight test. 
@@ -221,8 +254,31 @@ Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHo
 #### 2.4.1.5. (Optional) Fine-tune PIDs using Autotune
 <a name="autotune"/>
 
-#### 2.4.1.5. FlowHold Mode
+#### 2.4.1.6. FlowHold Mode
 <a name="flowhold"/>
+
+Unplug the connector that connects your Kakute F7AIO to your PX4Flow sensor and follow the steps below.
+
+The first step is to install QGroundControl (QGC) to flash firmware to the PX4Flow sensor. Download and install QGroundControl from [here](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html). Though QGC works on multiple operating systems, we found it to work best on Windows. 
+
+Plug in the USB to the PX4Flow sensor and open QGC, if it doesn't show up then you have to install additional drivers. Download and manually install the PX4Flow Windows Driver from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow_win_driver.zip) which may in turn require allowing installing unsigned drivers.
+
+
+Now, QGC should be able to detect your PX4Flow sensor. Download and unzip the PX4Flow-KLT Firmware from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow-klt-06Dec2014.zip). Note that other firmwares **do not work** with arducopter stack. 
+
+Unplug the sensor, click on the ``Firmware`` tab and replug the sensor.
+
+On the right hand side, click on the firmware version dropdown, and select ``Custom firmware file``. Click ``OK``. Then select the firmware downloaded above. QGC should now flash a firmware compatible with ArduPilot. QGC will now think that the sensor is a Pixhawk. Dont worry. Unplug the USB from the PX4Flow.
+
+Now connect the cable between Kakute F7AIO and PX4Flow. 
+
+**Remove the props.**
+
+Then, connect the USB to the Kakute F7AIO, don't forget to power everything from a battery first as the USB port doesn't provide enough power to power up everything. 
+
+
+- device address
+- flash custom firmware
 
 - Current problems with Loiter, PosHold.
 
