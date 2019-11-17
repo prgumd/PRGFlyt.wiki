@@ -245,39 +245,32 @@ The Intel Up Core board does NOT support legacy setting in BIOS. It ONLY has UEF
 ```
 sudo add-apt-repository ppa:ubilinux/up
 ```
-
 2. Update the repository list
 ```
 sudo apt update
 ```
-
 3. Remove all the generic installed kernel
 ```
 sudo apt-get autoremove --purge 'linux-.*generic'
 ```
-
 4. Install our kernel
 ```
 sudo apt-get install linux-image-generic-hwe-16.04-upboard
 ```
-
 5. Install the updates (please make sure to not upgrade the system to Ubuntu 18.04)
 ```
 sudo apt dist-upgrade -y
 sudo reboot
 ```
-
 6. Reboot
 ```
 sudo reboot
 ```
-
 7. After the reboot you can verify that the kernel is indeed installed by typing
 ```
 $ uname -a
 Linux upsquared-UP-APL01 4.15.0-37-generic #40~upboard03-Ubuntu SMP Wed Dec 12 16:21:24 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux
 ```
-
 #### 2.4.2.3. Install the Ampak firmware for WiFi and Bluetooth
 This firmware is available for UP Core (AP6214A chipset) and UP Core Plus (AP6355 chipset).
 
@@ -285,12 +278,10 @@ Just run the next command
 ```
 sudo apt install firmware-ampak
 ```
-
 Reboot your machine to get the firmware working:
 ```
 sudo reboot
 ```
-
 **WiFi**
 First at all, you may need to connect a WiFi antenna to your UP Core board [ANT1 connector].
 Check the UP Core connectors in https://downloads.up-community.org/download/up-core-connectors-description/.
@@ -306,8 +297,6 @@ Check your Bluetooth devices in your area:
 ```
 hcitool scan
 ```
-
-
 For other Kernel level and Networking changes, please follow [these](https://wiki.up-community.org/Ubuntu) instructions.
 
 
