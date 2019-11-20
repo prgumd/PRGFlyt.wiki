@@ -175,7 +175,7 @@ Now, follow the steps [here](http://ardupilot.org/copter/docs/common-acceleromet
 Now, follow the steps [here](http://ardupilot.org/copter/docs/common-rc-transmitter-flight-mode-configuration.html) to calibrate your RC transmitter after binding with your reciever. 
 
 #### 2.4.1.3. Motor Test and first flight
-<a name="calib"/>
+<a name="firstflight"/>
 
 Now, test the motors following the instructions [here](http://ardupilot.org/copter/docs/connect-escs-and-motors.html#checking-the-motor-numbering-with-the-mission-planner-motor-test), if the order is wrong, please verify the motor connections for your ESC (the connections shown in our diagram in [Section 2.4.1.1](#bl) are for Lumenier 35A 4in1 ESC). 
 
@@ -259,6 +259,12 @@ Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHo
 
 Unplug the connector that connects your Kakute F7AIO to your PX4Flow sensor and follow the steps below.
 
+The first step is to download a custom firmware which will force enable the PX4Flow to work on the Kakute F7AIO. This bug will probably be fixed on Ardupilot at some point and will not need this step. As of writing this article, you need this step. This fix was suggested in [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and comes from the fact that Kakute F7AIO is not defined in ``ardupilot/libraries/AP_HAL/AP_HAL_boards.h``. Download the custom arducopter firmware v3.6.11 with this fix from [here](). However, you can refer to [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and do the necessary changes and finally compile the code following instructions [here](http://ardupilot.org/dev/docs/building-the-code.html) if you are feeling extra enthusiastic or want a different version.
+
+Now, flash the firmware following [these instructions](http://ardupilot.org/planner/docs/common-loading-firmware-onto-pixhawk.html). Note that you can do this directly with Mission Planner as the board already has a bootloader and you don't need to do this through the BetaFlight software again.
+
+Now, we'll prepare our PX4Flow sensor to be used with the arducopter firmware. 
+
 The first step is to install QGroundControl (QGC) to flash firmware to the PX4Flow sensor. Download and install QGroundControl from [here](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html). Though QGC works on multiple operating systems, we found it to work best on Windows. 
 
 Plug in the USB to the PX4Flow sensor and open QGC, if it doesn't show up then you have to install additional drivers. Download and manually install the PX4Flow Windows Driver from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow_win_driver.zip) which may in turn require allowing installing unsigned drivers.
@@ -276,11 +282,24 @@ Now connect the cable between Kakute F7AIO and PX4Flow.
 
 Then, connect the USB to the Kakute F7AIO, don't forget to power everything from a battery first as the USB port doesn't provide enough power to power up everything. 
 
+If you see any errors you might have to calibrate the accelerometer again as given in Section [2.4.1.2](#calib). Also, note that the PX4Flow will not work if it is not getting altitude measurements from the TFMini Lidar.
 
-- device address
-- flash custom firmware
+Now, if you don't see any errors go to ``Status`` tab and look for ``opt_m_x``, ``opt_m_y`` values as shown below, they should be non zero and should change if you move your vehicle (with the PX4Flow sensor attached) around.
 
-- Current problems with Loiter, PosHold.
+<img src="Images/PRGWhippet/Alpha/HWAssembly/PX4Flow_CheckForData_MP.png" width="480">
+
+Now, you are ready to fly in FlowHold mode except for two steps. Change the ``FLOW_ORIENT_YAW`` parameter to the angle your copter's horizontal axis makes with the X axis on the PX4Flow sensor, if you used our mounting direction, this value should be set to zero. Also, check for ``FLOW_ADDR``, this should be set to 0 if you haven't modified your PX4Flow sensor by soldering the jumpers on the back. More details about th I2C address can be found [here](https://docs.px4.io/v1.9.0/en/sensor/px4flow.html).  
+
+If you change either of ``FLOW_ORIENT_YAW`` or  ``FLOW_ADDR``, power cycle your entire system and also unplug and replug your USB to your flight controller. Finally ensure that you are seeing changing values of ``opt_m_x``, ``opt_m_y`` in the ``Status`` tab before you proceed. **This is super important!**. 
+
+Now, change one of your flight modes in ``Config/Tuning > Flight Modes`` to ``FlowHold``. It is highly recommended that you have one mode as ``Stabilize``, other one as ``AltHold`` and preferably they are in this order ``Stabilize > AltHold > FlowHold`` as you don't want to accidently switch to ``FlowHold`` directly from ``Stabilize`` mode.
+
+Unplug your quadrotor from the PC, place the quadrotor outdoor or in a netted area indoor. Arm it in ``Stabilize`` mode, fly upto a meter high and switch to ``AltHold`` mode, the quadrotor should be holding altitude which requires minor correction from the user for keeping it in place. Now, when the quadrotor is almost stable switch it to ``FlowHold`` mode, you should have a quadrotor which can hold position on its own. 
+
+Viola you just built a quadrotor which can perform position hold autonomously, all on its own without the need of an external motion capture system. 
+
+Note that ``Loiter`` and ``PosHold`` mode should ideally work in a similar way, but currently these modes have bugs and don't work as they though with Kakute F7AIO. 
+
 
 ### 2.4.2. Up Board Setup
 <a name="up"/>
