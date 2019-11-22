@@ -150,8 +150,10 @@ To flash the arducopter firmware with bootloader you need to download the Betafl
 Now, follow the instructions from the [offical Kakute F7 AIO Manual](http://www.holybro.com/manual/Holybro_Kakute_F7_AIO_Manual.pdf) to install the drivers for your particular operating system. Though Windows is the hardest to get to work, we suggest using Windows since it had the most stable performance in our experience. 
 
 Now, press and hold the DFU button as shown below on the Kakute F7AIO while you plug in the USB to your computer. 
+(If you don't see `DFU` in Betaflight, please follow [this](https://www.youtube.com/watch?v=8mlNkIaFMPM) instruction.
 
 <img src="Images/PRGWhippet/Alpha/HWAssembly/DFU.png" width="480"> 
+
 
 Now, open the Betaflight configurator chrome app, it should say DFU on the top right corner as shown below. If this is not the case, follow the previous steps again carefully.
 
