@@ -209,9 +209,9 @@ Now, change the following parameters so that you start off with a reasonably sta
 | `ATC_RAT_YAW_FILT` | 2 | Yaw Rate Controller Filter Frequency |
 | `ATC_RAT_RLL_IMAX` | 0.5 | Roll Rate Controller Filter I gain maximum |
 | `ATC_RAT_PIT_IMAX` | 0.5 | Pitch Rate Controller Filter I gain maximum |
-| `ATC_YAW_PIT_IMAX` | 0.2 | Yaw Rate Controller Filter I gain maximum |
+| `ATC_RAT_YAW_IMAX` | 0.2 | Yaw Rate Controller Filter I gain maximum |
 | `SCHED_LOOP_RATE ` | 800 | Main Control Loop Frequency |
-| `INS_GYRO_FILTER` | 600 | Filter Cutoff Frequency for Gyroscopes |
+| `INS_GYRO_FILTER` | 60 | Filter Cutoff Frequency for Gyroscopes |
 
 - Soft-mounting
 - Load params. (resets your calibration, sets up serial and stuff).
