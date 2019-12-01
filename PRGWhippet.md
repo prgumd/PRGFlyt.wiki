@@ -212,6 +212,18 @@ Now, change the following parameters so that you start off with a reasonably sta
 | `ATC_RAT_YAW_IMAX` | 0.2 | Yaw Rate Controller Filter I gain maximum |
 | `SCHED_LOOP_RATE ` | 800 | Main Control Loop Frequency |
 | `INS_GYRO_FILTER` | 60 | Filter Cutoff Frequency for Gyroscopes |
+| ``EK2_ENABLE`` | 1 | Enable EKF2 Computation for State Estimation |
+| ``AHRS_EKF_TYPE`` | 2 | Use EKF2 state estimates for attitude and position control|
+| ``MAG_ENABLE``  | 0 | Disable Magnetometer |
+| ``EK2_MAG_CAL``  | 2 | Disable Magnetometer calibration on the fly |
+| ``LOG_BITMASK`` | 0 | Disable Logging |
+| ``COMPASS_USE`` | 0 | Disable Compass |
+| ``COMPASS_USE2`` | 0 | Disable Compass 2 |
+| ``COMPASS_USE3`` | 0 | Disable Compass 3 |
+| ``ARMING_CHECK`` | 0 | Disable PreArm Checks | 
+| ``FS_CRASH_CHECK`` | 0 | Disable Crash Detection |
+
+
 
 - Soft-mounting
 - Load params. (resets your calibration, sets up serial and stuff).
@@ -251,6 +263,17 @@ Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHo
 
 <img src="Images/PRGWhippet/Alpha/HWAssembly/mp_setup_flight_mode.png" width="480">
 
+Also, before you fly change a few EKF parameters which is used for state estimation shown below.
+
+| Parameter     		|      Value        |  
+|----------|-------------  |
+| ``EK2_ALT_SOURCE`` | 1 |
+| ``RNGFND1_MAX_CM`` or ``RNGFND_MAX_CM`` | 1000 (indoors) or 600 (outdoors) |
+| ``RNGFND1_GNDCLEAR `` or ``RNGFND_GNDCLEAR `` | 10 (distance of sensor from ground when vehicle is landed) |
+
+
+- ``THR_DZ`` when doesn't work
+- Take off on AltHold Mode.
 
 
 #### 2.4.1.5. (Optional) Fine-tune PIDs using Autotune
