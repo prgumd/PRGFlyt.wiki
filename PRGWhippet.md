@@ -119,19 +119,23 @@ The first step is the bare minimum to fly a manual quadrotor. This is similar to
 
 Once the aforementioned connections are made, please follow the instructions in Sections [2.4.1.1](#bl) to [2.4.1.3](#calib).
 
+<a name="wiringtfmini"/>
+
 Now assuming you have a stable manually flying quadrotor, now it's time to get into some autonomy. First step is to hold altitude using a TFMini Lidar. The TFMini is connected to the KakuteF7AIO using a serial connection as shown below.
 
-<a name="wiringtfmini"/>
+
 <img src="Images/PRGWhippet/Alpha/HWAssembly/2.png" width="640"> 
 
 Now, go to Section [2.4.1.4](#althold) for software setup instructions.
+
+<a name="wiringpx4flow"/>
 
 Now, we have AltHold working perfectly, i.e., the vehicle can hold altitude on it's own using the feedback from the TFMini. Next, we want to hold position in full 3D as well. For this we will need to connect the PX4Flow sensor. In our experience, [PX4Flow v1.3.1 from Hobbypower](https://www.amazon.com/Hobbypower-PX4FLOW-Optical-PIXHAWK-Control/dp/B01FJVF1QM/ref=asc_df_B01FJVF1QM/?tag=hyprod-20&linkCode=df0&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016&psc=1&tag=&ref=&adgrpid=61059095029&hvpone=&hvptwo=&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016) worked the best. 
 
 
 Connect the PX4Flow as shown below.
 
-<a name="wiringpx4flow"/>
+
 <img src="Images/PRGWhippet/Alpha/HWAssembly/3.png" width="640"> 
 
 Now, go to Section [2.4.1.6](#flowhold) for software setup instructions.
