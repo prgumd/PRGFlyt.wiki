@@ -67,7 +67,7 @@ Note that the above table represents the Bill Of Materials for the best performa
 | Lumenier 35A 4In1 ESC |  1 | 60 | 60 | [Link](https://www.getfpv.com/lumenier-blheli-32-35a-4-in-1-esc-2-4s-w-bec-3a-12v-1a-5v-dshot-1200.html) |
 | T-Motor F45A BLHeli_32 4In1 ESC | 1 | 64 | 64 | [Link](https://www.getfpv.com/t-motor-f45a-3-6s-blheli-32-4-in-1-esc.html) |
 
-A cost effective motor + ESC combo will be to use EMAX RS1306B 4000KV Motors with a DYS 4In1 BLHeli_S ESC (not that this ESC is ot BLHeli_32). The smoothest performance will be obtained using any T-Motor motor with the T-Motor 45A ESC.
+A cost effective motor + ESC combo will be to use EMAX RS1306B 4000KV Motors with a DYS 4In1 BLHeli_S ESC (noet that this ESC is not BLHeli_32). The smoothest performance will be obtained using any T-Motor motor with the T-Motor 45A ESC.
 
 **Also note that, [EMAX Bullet Series of ESCs](https://emaxmodel.com/electronics.html/esc/bullet-series-esc.html) have some problems working with various autopilots and it is highly recommended to avoid them.**
 
@@ -75,6 +75,9 @@ A cost effective motor + ESC combo will be to use EMAX RS1306B 4000KV Motors wit
 ### 2.1.1. Details On Required Bolts, Nuts and Standoffs
 <a name="boltsalpha"/>
 
+**Coming Soon**.
+
+<!--
 | Item     		|      Qty        |  
 |----------|-------------  |
 | 6 mm M2 Bolts  |  4 | 
@@ -85,7 +88,7 @@ A cost effective motor + ESC combo will be to use EMAX RS1306B 4000KV Motors wit
 | 6 mm Nylon M3 F-F Standoff  |  4 | 
 | 12 mm M3 Bolts  |  8 | 
 | 20 mm Nylon M3 M-F Standoff  |  12 | 
-| M3 Nuts  |  4 |
+| M3 Nuts  |  4 | --->
 
 ### 2.1.2. Tools And Miscellaneous Items Required
 <a name="toolsalpha"/>
@@ -112,13 +115,14 @@ Wiring for the PRGWhippetAlpha is divided into three steps, these three steps he
 
 The first step is the bare minimum to fly a manual quadrotor. This is similar to a racing quadrotor. This step should help obtain a basic tune before trying out any autonomy functionality.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/1.png" width="480"> 
+<img src="Images/PRGWhippet/Alpha/HWAssembly/1.png" width="640"> 
 
 Once the aforementioned connections are made, please follow the instructions in Sections [2.4.1.1](#bl) to [2.4.1.3](#calib).
 
 Now assuming you have a stable manually flying quadrotor, now it's time to get into some autonomy. First step is to hold altitude using a TFMini Lidar. The TFMini is connected to the KakuteF7AIO using a serial connection as shown below.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/2.png" width="480"> 
+<a name="wiringtfmini"/>
+<img src="Images/PRGWhippet/Alpha/HWAssembly/2.png" width="640"> 
 
 Now, go to Section [2.4.1.4](#althold) for software setup instructions.
 
@@ -127,6 +131,7 @@ Now, we have AltHold working perfectly, i.e., the vehicle can hold altitude on i
 
 Connect the PX4Flow as shown below.
 
+<a name="wiringpx4flow"/>
 <img src="Images/PRGWhippet/Alpha/HWAssembly/3.png" width="480"> 
 
 Now, go to Section [2.4.1.6](#flowhold) for software setup instructions.
@@ -143,14 +148,15 @@ Now, go to Section [2.4.1.6](#flowhold) for software setup instructions.
 #### 2.4.1.1. Flashing Firmware with Bootloader
 <a name="bl"/>
 
-Download the arducopter firmware with bootloader ``arducopter_with_bl.hex`` from [here](http://firmware.ardupilot.org/Copter/stable-3.6.11/KakuteF7/). Any version should ideally work, but the suggested version is 3.6.11 as currently it is tested and the latest stable version. 
+Download the arducopter firmware with bootloader ``arducopter_with_bl.hex`` from [here](https://drive.google.com/file/d/1g23gEFlkacA2aiYYuIHkps8l909DnQq2/view?usp=sharing). 
+<!-- Any version should ideally work, but the suggested version is 3.6.11 as currently it is tested and the latest stable version. -->
 
 To flash the arducopter firmware with bootloader you need to download the Betaflight configurator chrome app from [here](https://chrome.google.com/webstore/detail/betaflight-configurator/kdaghagfopacdngbohiknlhcocjccjao?hl=en). You'll need Google Chrome web browser for this step. If you don't have Google Chrome, please download it from [here](https://www.google.com/chrome/).
 
 Now, follow the instructions from the [offical Kakute F7 AIO Manual](http://www.holybro.com/manual/Holybro_Kakute_F7_AIO_Manual.pdf) to install the drivers for your particular operating system. Though Windows is the hardest to get to work, we suggest using Windows since it had the most stable performance in our experience. 
 
 Now, press and hold the DFU button as shown below on the Kakute F7AIO while you plug in the USB to your computer. 
-(If you don't see `DFU` in Betaflight, please follow [this](https://www.youtube.com/watch?v=8mlNkIaFMPM) instruction.
+(If you don't see ``DFU`` in Betaflight, please follow [this](https://www.youtube.com/watch?v=8mlNkIaFMPM) instruction.
 
 <img src="Images/PRGWhippet/Alpha/HWAssembly/DFU.png" width="480"> 
 
@@ -170,9 +176,12 @@ If you have done all the previous steps correctly, the flight controller should 
 
 #### 2.4.1.2. Calibration with Arducopter
 <a name="calib"/>
+
 Download Mission Planner for Windows from [here](http://ardupilot.org/planner/docs/mission-planner-installation.html). Note that this is officially supported on Windows for now. However, many people have gotten it to work on Linux, more details about this can be found [here](https://discuss.ardupilot.org/t/running-mission-planner-on-linux/19100).
 
+
 Now, follow the steps [here](http://ardupilot.org/copter/docs/common-accelerometer-calibration.html) to calibrate your accelerometer. 
+
 
 Now, follow the steps [here](http://ardupilot.org/copter/docs/common-rc-transmitter-flight-mode-configuration.html) to calibrate your RC transmitter after binding with your reciever. 
 
@@ -224,26 +233,30 @@ Now, change the following parameters so that you start off with a reasonably sta
 | ``FS_CRASH_CHECK`` | 0 | Disable Crash Detection |
 
 
+By default, your quadrotor should follow the Mode 2 convention, i.e., left stick up/down controls throttle, left stick left/right controls Yaw, right stick up/down controls pitch and right stick left/right controls roll. If any of these are flipped, you can flip the channel in your RC Transmitter or by setting [``RCn_REVERSED``](http://ardupilot.org/plane/docs/rc-throw-trim.html) flag to ``1`` in Mission Planner. By default ``RC1`` is set to Roll, ``RC2`` is set to Pitch, ``RC3`` is set to Throttle and ``RC4`` is set to Yaw. Note that ``RC1`` to ``RC4`` doesn't map to reciever 1 though 4 directly, in fact they are reversed in Mode 2, i.e., ``RC1 -> CH4``, ``RC2 -> CH3``, ``RC3 -> CH2`` and ``RC4 -> CH1`` (Mode details can be found [here](http://www.customrcmodels.com/Tanks/id92.htm)). In short, for default settings, ``CH1`` to ``CH4`` on the trasmitter should control Throttle, Roll, Pitch and Yaw respectively. Make sure that channel directions are correct and not flipped before you fly, i.e., stick up/right should increase and stick down/left should decrease the value. If for some reason you don't like Mode 2 or want custom RC Mappings you can follow the instructions [here](http://ardupilot.org/copter/docs/common-rcmap.html).
 
-- Soft-mounting
-- Load params. (resets your calibration, sets up serial and stuff).
-- Test directions transmitter swap. TRPY order. Change order here http://ardupilot.org/copter/docs/common-rcmap.html
-- Now, go to an open area outdoor or a netted area indoor for your first flight test. 
-- Tune in Acro mode.
+Now, go ahead and fly in your quadrotor in Stabilise mode an open area outdoor or in a netted area indoor. Make sure to fly atleast 1 m over the ground and 1 m under the ceiling to avoid any ground/ceiling effect. If you quadrotor has a lot of oscillation, tune the quadrotor in Acro mode (not stabilize) to dampen out the oscillations. **DO THIS STEP BEFORE YOU PROCEED TO ANY AUTONOMY FUNCIONALITY.**
+
+If you see mid throttle oscillations and they don't dampen even after excessive tuning of PIDs and/or `INS_GYRO_FILTER` and/or `ATC_RAT_RLL_FILT` and/or `ATC_RAT_RLL_FILT` and/or `ATC_RAT_PIT_FILT` and/or `ATC_RAT_YAW_FILT` you might want to soft-mount your motors as described in [this video](https://www.youtube.com/watch?v=Ybx4oVB2Vvg).
+
+
+<!-- - Load params. (resets your calibration, sets up serial and stuff). -->
+
+
 
 #### 2.4.1.4. AltHold Mode
 <a name="althold"/>
 
-Go back to Section [2.3.1](#wiring) for the wiring diagram to connect the TFMini Lidar, which we'll use to hold altitude. Set the following parameters to start using TFMini (Use the search bar in ``Full Parameter List`` tab in ``CONFIG\TUNING`` tab in Mission Planner). Here we connected the TFMini to ``UART2``, please adapt the ``SERIAL`` number if you changed the ``UART`` port.
+Go back to Section [2.3.1](#wiringtfmini) for the wiring diagram to connect the TFMini Lidar, which we'll use to hold altitude. Set the following parameters to start using TFMini (Use the search bar in ``Full Parameter List`` tab in ``CONFIG\TUNING`` tab in Mission Planner). Here we connected the TFMini to ``UART2``, please adapt the ``SERIAL`` number if you changed the ``UART`` port.
 
-| Parameter     		|      Value        |  
-|----------|-------------  |
-| ``SERIAL2_PROTOCOL`` | 9 |
-| ``SERIAL2_BAUD`` | 115 |
-| ``RNGFND1_TYPE`` or ``RNGFND_TYPE`` | 20 |
-| ``RNGFND1_MIN_CM`` or ``RNGFND_MIN_CM`` | 30 |
-| ``RNGFND1_MAX_CM`` or ``RNGFND_MAX_CM`` | 1000 (indoors) or 600 (outdoors) |
-| ``RNGFND1_GNDCLEAR `` or ``RNGFND_GNDCLEAR `` | 10 (distance of sensor from ground when vehicle is landed) |
+| Parameter     		|      Value        |  Notes |
+|----------|-------------  | -----------  |
+| ``SERIAL2_PROTOCOL`` | 9 | Rangefinder |
+| ``SERIAL2_BAUD`` | 115 | 115200 |
+| ``RNGFND1_TYPE`` or ``RNGFND_TYPE`` | 20 |  Benewake TFMini |
+| ``RNGFND1_MIN_CM`` or ``RNGFND_MIN_CM`` | 30 | Min. dist that rangefinder can reliably read in cm |
+| ``RNGFND1_MAX_CM`` or ``RNGFND_MAX_CM`` | 1000 (indoors) or 600 (outdoors) | Max. dist that rangefinder can reliably read in cm |
+| ``RNGFND1_GNDCLEAR `` or ``RNGFND_GNDCLEAR `` | 10 | Distance of sensor from ground when vehicle is landed |
 
 Restart your flight-controller by power cycling and disconnecting the USB cable. You should see the ``sonarrange`` values changing in ``Status`` tab of Mission Planner when you move the vehicle/TFMini. 
 
@@ -265,41 +278,45 @@ Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHo
 
 Also, before you fly change a few EKF parameters which is used for state estimation shown below.
 
-| Parameter     		|      Value        |  
-|----------|-------------  |
+| Parameter     		|      Value        |  Notes |
+|----------|-------------  | -------------  |
 | ``EK2_ALT_SOURCE`` | 1 |
-| ``RNGFND1_MAX_CM`` or ``RNGFND_MAX_CM`` | 1000 (indoors) or 600 (outdoors) |
-| ``RNGFND1_GNDCLEAR `` or ``RNGFND_GNDCLEAR `` | 10 (distance of sensor from ground when vehicle is landed) |
+| ``RNGFND1_MAX_CM`` or ``RNGFND_MAX_CM`` | 1000 | 1000 for indoors and 600 for outdoors |
+| ``RNGFND1_GNDCLEAR `` or ``RNGFND_GNDCLEAR `` | 10 |distance of sensor from ground when vehicle is landed |
+| ``EK2_GPS_TYPE`` | 3 | Do not use GPS as we are indoors |
+| ``EK2_RNG_USE_HGT`` | 70 | Use this percentage as range finder measurements as primary height source |
 
 
-- ``THR_DZ`` when doesn't work
-- Take off on AltHold Mode.
+Take off in Stabilize mode, once you are about 1 m high and reasonably stable, switch to AltHold mode when the throttle stick is at about 50% (while doing this for the first time, make sure you have enough headroom). Now the quadrotor should hold altitude requiring minimal adjustments in roll, pitch and yaw. You can adjust the ascent/descent rate by moving the throttle stick up/down respectively. If the AltHold mode is very sensitive to throttle mid stick you can increase the dead-band (the larger the value the mode play you have with throttle sitck when AltHold will be active without ascending/descending) by changing the value of ``THR_DZ`` in Mission Planner.
 
+
+Once AltHold is works well, try the autotake off feature in AltHold mode as follows.
+
+Start in AltHold mode and try to take off by moving throttle slowly to about 50% throttle, the quadrotor should slowly takeoff and hold altitude requiring minimal adjustments in roll, pitch and yaw. As again, you can adjust the ascent/descent rate by moving the throttle stick up/down respectively. You can land the quadrotor by moving the throttle stick slowly down.
+
+If your gains are still not perfect, proceed to Section [2.4.1.5.](#autotune) for autotuning your gains. If everything works well, we are can proceed to holding position using the optical flow sensor coupled with the TFMini Lidar. Now, go to Section [2.3.1](#wiringpx4flow) for wiring instructions of the PX4Flow sensor.
 
 #### 2.4.1.5. (Optional) Fine-tune PIDs using Autotune
 <a name="autotune"/>
+
+**Coming Soon**.
 
 #### 2.4.1.6. FlowHold Mode
 <a name="flowhold"/>
 
 Unplug the connector that connects your Kakute F7AIO to your PX4Flow sensor and follow the steps below.
 
-The first step is to download a custom firmware which will force enable the PX4Flow to work on the Kakute F7AIO. This bug will probably be fixed on Ardupilot at some point and will not need this step. As of writing this article, you need this step. This fix was suggested in [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and comes from the fact that Kakute F7AIO is not defined in ``ardupilot/libraries/AP_HAL/AP_HAL_boards.h``. Download the custom arducopter firmware v3.6.11 with this fix from [here](). However, you can refer to [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and do the necessary changes and finally compile the code following instructions [here](http://ardupilot.org/dev/docs/building-the-code.html) if you are feeling extra enthusiastic or want a different version.
+The first step is to download a custom firmware which will force enable the PX4Flow to work on the Kakute F7AIO. This bug will probably be fixed on Ardupilot at some point and will not need this step. As of writing this article, you need this step. This fix was suggested in [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and comes from the fact that Kakute F7AIO is not defined in ``ardupilot/libraries/AP_HAL/AP_HAL_boards.h``. Download the custom arducopter firmware v3.6.11 with this fix from [here](https://drive.google.com/file/d/1LqKh8q4WA59-23EJCpJAqgqRoVRDPj4O/view?usp=sharing). However, you can refer to [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and do the necessary changes and finally compile the code following instructions [here](http://ardupilot.org/dev/docs/building-the-code.html) if you are feeling extra enthusiastic or want a different version.
 
 Now, flash the firmware following [these instructions](http://ardupilot.org/planner/docs/common-loading-firmware-onto-pixhawk.html). Note that you can do this directly with Mission Planner as the board already has a bootloader and you don't need to do this through the BetaFlight software again.
 
 Now, we'll prepare our PX4Flow sensor to be used with the arducopter firmware. 
 
-The first step is to install QGroundControl (QGC) to flash firmware to the PX4Flow sensor. Download and install QGroundControl from [here](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html). Though QGC works on multiple operating systems, we found it to work best on Windows. 
-
-Plug in the USB to the PX4Flow sensor and open QGC, if it doesn't show up then you have to install additional drivers. Download and manually install the PX4Flow Windows Driver from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow_win_driver.zip) which may in turn require allowing installing unsigned drivers.
-
-
-Now, QGC should be able to detect your PX4Flow sensor. Download and unzip the PX4Flow-KLT Firmware from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow-klt-06Dec2014.zip). Note that other firmwares **do not work** with arducopter stack. 
-
-Unplug the sensor, click on the ``Firmware`` tab and replug the sensor.
-
-On the right hand side, click on the firmware version dropdown, and select ``Custom firmware file``. Click ``OK``. Then select the firmware downloaded above. QGC should now flash a firmware compatible with ArduPilot. QGC will now think that the sensor is a Pixhawk. Dont worry. Unplug the USB from the PX4Flow.
+- The first step is to install QGroundControl (QGC) to flash firmware to the PX4Flow sensor. Download and install QGroundControl from [here](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html). Though QGC works on multiple operating systems, we found it to work best on Windows. 
+- Plug in the USB to the PX4Flow sensor and open QGC, if it doesn't show up then you have to install additional drivers. Download and manually install the PX4Flow Windows Driver from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow_win_driver.zip) which may in turn require allowing installing unsigned drivers.
+- Now, QGC should be able to detect your PX4Flow sensor. Download and unzip the PX4Flow-KLT Firmware from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow-klt-06Dec2014.zip). Note that other firmwares **do not work** with arducopter stack. 
+- Unplug the sensor, click on the ``Firmware`` tab and replug the sensor.
+- On the right hand side, click on the firmware version dropdown, and select ``Custom firmware file``. Click ``OK``. Then select the firmware downloaded above. QGC should now flash a firmware compatible with ArduPilot. QGC will now think that the sensor is a Pixhawk. Dont worry. Unplug the USB from the PX4Flow.
 
 Now connect the cable between Kakute F7AIO and PX4Flow. 
 
@@ -323,7 +340,7 @@ Unplug your quadrotor from the PC, place the quadrotor outdoor or in a netted ar
 
 Viola you just built a quadrotor which can perform position hold autonomously, all on its own without the need of an external motion capture system. 
 
-Note that ``Loiter`` and ``PosHold`` mode should ideally work in a similar way, but currently these modes have bugs and don't work as they though with Kakute F7AIO. 
+Note that ``Loiter`` and ``PosHold`` mode should ideally work in a similar way, but currently these modes have bugs and don't work as they should with Kakute F7AIO. 
 
 
 ### 2.4.2. Up Board Setup
