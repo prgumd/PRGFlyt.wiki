@@ -132,7 +132,7 @@ Now, we have AltHold working perfectly, i.e., the vehicle can hold altitude on i
 Connect the PX4Flow as shown below.
 
 <a name="wiringpx4flow"/>
-<img src="Images/PRGWhippet/Alpha/HWAssembly/3.png" width="480"> 
+<img src="Images/PRGWhippet/Alpha/HWAssembly/3.png" width="640"> 
 
 Now, go to Section [2.4.1.6](#flowhold) for software setup instructions.
 
