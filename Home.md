@@ -13,9 +13,9 @@ All our hardware platforms are named after dog breeds with the names representin
 
 | Name     |      Motor to Motor Length        |  Max. Weight | 
 |----------|-------------  |------ | 
-| [PRGWhippet](PRGWhippet) | 110 - 160 mm | 300 g| 
+| [PRGWhippet](PRGWhippet) | 100 - 160 mm | 300 g| 
 | PRGCorgi | 180 - 210 mm | 700 g| 
-| [PRGHusky](PRGHusky) | 250 - 360 mm | 1300 g |
+| [PRGHusky](PRGHusky) | 240 - 360 mm | 1300 g |
 | PRGLabrador | 450 - 500 mm | 2000 g |
 | PRGMastiff | >= 650 mm | 3500 g |
 
@@ -29,9 +29,98 @@ Note that each quadrotor can be built with different autopilot softwares and eac
 
 
 
-## Tested Autopilot Hardware and Sensors
+## Tested Hardware
+
+<table>
+ <tr> 
+	<th colspan="8"> Flight Controllers (FCUs) </th>
+ </tr>
+  <tr>
+    <th> Hardware Name </th>
+    <th> Firmware Version </th>
+    <th colspan="4"> Working </th>
+    <th> Sourcing Link </th>
+    <th> Price in USD </th>
+  </tr>
+  <tr>
+    <td> </td>
+    <td>  </td>
+    <td> Stabilize </td>
+    <td> AltHold </td>
+    <td> FlowHold  </td>
+    <td> Loiter  </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+   <tr>
+    <td> Holybro Kakute F7 AIO V1.0 </td>
+    <td> ArduCopter 3.6.11 </td>
+    <td> &#9745; </td>
+    <td> &#9745; </td>
+    <td> &#9745; (Force Source) </td>
+    <td> &#9745; (Force Source) </td>
+    <td>  [Link](http://www.holybro.com/product/kakute-f7-aio/) </td>
+    <td> 49.00 </td>
+  </tr>
+    <tr>
+    <td> Holybro Kakute F7 AIO V1.5 </td>
+    <td> ArduCopter 3.6.11 </td>
+    <td> &#9744; </td>
+    <td> &#9744; </td>
+    <td> &#9744; </td>
+    <td> &#9744; </td>
+    <td> [Link](https://shop.holybro.com/kakute-f7-aio-v15_p1173.html) </td>
+    <td> 49.00 </td>
+  </tr>
+  <tr>
+    <td> Holybro Kakute F7 Mini </td>
+    <td> ArduCopter 3.6.11 </td>
+    <td> &#9745; </td>
+    <td> &#9746; </td>
+    <td> &#9746; </td>
+    <td> &#9746; </td>
+    <td> [Link](https://shop.holybro.com/kakute-f7-mini_p1133.html) </td>
+    <td> 43.00 </td>
+  </tr>
+  <tr>
+    <td> mRo Pixhawk (Bare-bones) </td>
+    <td> ArduCopter 3.6.11 </td>
+    <td> &#9745; </td>
+    <td> &#9745; </td>
+    <td> &#9745; (Needs Compass) </td>
+    <td> &#9745; (Needs Compass) </td>
+    <td> [Link](https://store.mrobotics.io/Genuine-PixHawk-1-Barebones-p/mro-pixhawk1-bb-mr.htm) </td>
+    <td> 129.90 </td>
+  </tr>
+  <tr>
+    <td> mRo PixRacer R15 </td>
+    <td> ArduCopter 3.6.11 </td>
+    <td> &#9745; </td>
+    <td> &#9745; </td>
+    <td> &#9745; (Needs Compass) </td>
+    <td> &#9745; (Needs Compass) </td>
+    <td> [Link](https://store.mrobotics.io/Genuine-PixHawk-1-Barebones-p/mro-pixhawk1-bb-mr.htm) </td>
+    <td> 99.00 </td>
+  </tr>
+  <tr>
+    <td> Holybro kakute F4 AIO V2 </td>
+    <td> ArduCopter 3.6.11 </td>
+    <td> &#9745; </td>
+    <td> &#9746; (Issues at high loop rate, alt gains or dips) </td>
+    <td> &#9744; </td>
+    <td> &#9744; </td>
+    <td> [Link](https://shop.holybro.com/kakute-f4-all-in-one-v2_p1072.html) </td>
+    <td> 40.00 </td>
+  </tr>
+  <tr> 
+	<th colspan="8"> Electronic Speed Controllers (ESCs) </th>
+ </tr>
+ </table>
 
 
+
+## Learning about Quadrotors
+Please watch the videos from [this link](https://www.youtube.com/playlist?list=PLZgpos4wVnCYhf5jsl2HcsCl_Pql6Kigk) to learn about quadrotor autonomy.
 
 
 ## Citation

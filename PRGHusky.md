@@ -24,8 +24,7 @@ PRGHusky comes in the following configurations (Click on the name for hardware a
 ## 2. What Is PRGHuskyAlpha?
 <a name="prghuskyalpha"/>
 
-PRGHuskyAlpha is a 360 size standard quadrotor built from scratch using the Ardupilot based flight controllers. 
-
+PRGHuskyAlpha is a 240-360 size standard quadrotor built from scratch using the Ardupilot based flight controllers. 
 
 
 ## 3. What Is PRGHuskyGamma?

@@ -30,7 +30,7 @@ PRGWhippet comes in the following configurations (Click on the name for hardware
 ## 2. What Is PRGWhippetAlpha?
 <a name="prgwhippetalpha"/>
 
-PRGWhippetAlpha is a 110-160 size nano quadrotor built from scratch using the Ardupilot based flight controllers for indoor autonomy using on-board sensing and computation. 
+PRGWhippetAlpha is a 100-160 size nano quadrotor built from scratch using the Ardupilot based flight controllers for indoor autonomy using on-board sensing and computation. 
 
 
 ## 2.1. Bill Of Materials
