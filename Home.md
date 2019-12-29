@@ -59,7 +59,7 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <td> &#9745; </td>
     <td> &#9745; (Force Source) </td>
     <td> &#9745; (Force Source) </td>
-    <td>  [Link](http://www.holybro.com/product/kakute-f7-aio/) </td>
+    <td> <a href="http://www.holybro.com/product/kakute-f7-aio/">Link</a>  </td>
     <td> 49.00 </td>
   </tr>
     <tr>
@@ -69,7 +69,7 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <td> &#9744; </td>
     <td> &#9744; </td>
     <td> &#9744; </td>
-    <td> [Link](https://shop.holybro.com/kakute-f7-aio-v15_p1173.html) </td>
+    <td> <a href="https://shop.holybro.com/kakute-f7-aio-v15_p1173.html">Link</a> </td>
     <td> 49.00 </td>
   </tr>
   <tr>
@@ -79,7 +79,7 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <td> &#9746; </td>
     <td> &#9746; </td>
     <td> &#9746; </td>
-    <td> [Link](https://shop.holybro.com/kakute-f7-mini_p1133.html) </td>
+    <td> <a href="https://shop.holybro.com/kakute-f7-mini_p1133.html">Link</a> </td>
     <td> 43.00 </td>
   </tr>
   <tr>
@@ -89,7 +89,7 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <td> &#9745; </td>
     <td> &#9745; (Needs Compass) </td>
     <td> &#9745; (Needs Compass) </td>
-    <td> [Link](https://store.mrobotics.io/Genuine-PixHawk-1-Barebones-p/mro-pixhawk1-bb-mr.htm) </td>
+    <td> <a href="https://store.mrobotics.io/Genuine-PixHawk-1-Barebones-p/mro-pixhawk1-bb-mr.htm">Link</a> </td>
     <td> 129.90 </td>
   </tr>
   <tr>
@@ -99,7 +99,7 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <td> &#9745; </td>
     <td> &#9745; (Needs Compass) </td>
     <td> &#9745; (Needs Compass) </td>
-    <td> [Link](https://store.mrobotics.io/Genuine-PixHawk-1-Barebones-p/mro-pixhawk1-bb-mr.htm) </td>
+    <td> <a href="https://store.mrobotics.io/Genuine-PixHawk-1-Barebones-p/mro-pixhawk1-bb-mr.htm">Link</a> </td>
     <td> 99.00 </td>
   </tr>
   <tr>
@@ -109,7 +109,7 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <td> &#9746; (Issues at high loop rate, alt gains or dips) </td>
     <td> &#9744; </td>
     <td> &#9744; </td>
-    <td> [Link](https://shop.holybro.com/kakute-f4-all-in-one-v2_p1072.html) </td>
+    <td> <a href="https://shop.holybro.com/kakute-f4-all-in-one-v2_p1072.html">Link</a> </td>
     <td> 40.00 </td>
   </tr>
  </table>
