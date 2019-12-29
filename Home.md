@@ -112,12 +112,13 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <td> [Link](https://shop.holybro.com/kakute-f4-all-in-one-v2_p1072.html) </td>
     <td> 40.00 </td>
   </tr>
+ </table>
+
+<table>
   <tr> 
 	<th colspan="8"> Electronic Speed Controllers (ESCs) </th>
  </tr>
  </table>
-
-
 
 ## Learning about Quadrotors
 Please watch the videos from [this link](https://www.youtube.com/playlist?list=PLZgpos4wVnCYhf5jsl2HcsCl_Pql6Kigk) to learn about quadrotor autonomy.
