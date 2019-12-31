@@ -116,8 +116,70 @@ Note that each quadrotor can be built with different autopilot softwares and eac
 
 <table>
   <tr> 
-	<th colspan="8"> Electronic Speed Controllers (ESCs) </th>
+	<th colspan="6"> Electronic Speed Controllers (ESCs) </th>
  </tr>
+ <tr>
+    <th> Hardware Name </th>
+    <th> Firmware Version </th>
+    <th> Working </th>
+    <th> Best Protocol </th>
+    <th> Sourcing Link </th>
+    <th> Price in USD </th>
+  </tr>
+  <tr>
+    <th> Lumenier 35A 4 In 1 </th>
+    <th> 3.6.7 - 4.0.0.rc5-dev </th>
+    <th> &#9745; </th>
+    <th> DShot 1200 </th>
+    <th> <a href="https://www.getfpv.com/lumenier-blheli-32-35a-4-in-1-esc-2-4s-w-bec-3a-12v-1a-5v-dshot-1200.html?utm_source=google&utm_medium=cpc&adpos=1o2&scid=scplp7413&sc_intid=7413&gclid=Cj0KCQiAgKzwBRCjARIsABBbFujmjNy3VZtjV8_usUPwO9TleJdVIfiR_5Q-pL2BT9mvJJ1vBPa4xcoaAm0aEALw_wcB">Link</a> </th>
+    <th> 59.99 </th>
+  </tr>
+  <tr>
+    <th> DYS F20A 4 In 1 </th>
+    <th> 3.6.7 - 4.0.0.rc5-dev </th>
+    <th> &#9746; (Buggy) </th>
+    <th> DShot 600 </th>
+    <th> <a href="https://www.getfpv.com/dys-f20a-4-in-1-esc-blheli-s-dshot.html">Link</a> </th>
+    <th> 38.99 </th>
+  </tr>
+ </table>
+
+ <table>
+  <tr> 
+  <th colspan="6"> Sensors </th>
+ </tr>
+ <tr>
+    <th> Hardware Name </th>
+    <th> Ardupilot Compatibility (Firmware Version) </th>
+    <th> Working </th>
+    <th> Sourcing Link </th>
+    <th> Price in USD </th>
+    <th> Drivers/Documentation/Setup Guide </th>
+  </tr>
+   <tr>
+    <th> Benewake TFmini </th>
+    <th> &#9745; (3.6.7 - 4.0.0.rc5-dev) </th>
+    <th> &#9745; (UART Only) </th>
+    <th> <a href="https://www.sparkfun.com/products/14588">Link</a> </th>
+    <th> 44.95 </th>
+    <th> <a href="https://github.com/NitinJSanket/RoboticsHardware/blob/master/LIDAR.md#tfmini">Sensor Specs</a> </th>
+  </tr>
+  <tr>
+    <th> Hobbypower PX4Flow v1.3.1 </th>
+    <th> &#9745; (3.6.7 - 4.0.0.rc5-dev) </th>
+    <th> &#9745; (UART Only) </th>
+    <th> <a href="https://www.amazon.com/Hobbypower-PX4FLOW-Optical-PIXHAWK-Control/dp/B01FJVF1QM/ref=asc_df_B01FJVF1QM/?tag=hyprod-20&linkCode=df0&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016&psc=1&tag=&ref=&adgrpid=61059095029&hvpone=&hvptwo=&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016">Link</a> </th>
+    <th> 44.95 </th>
+    <th> <a href="http://www.roboweb.net/documents/file/download/file_id/177/">Sensor Datasheet</a> </th>
+  </tr>
+  <tr>
+    <th> OpenMV M7/H7 Camera </th>
+    <th> &#9745; (4.0.0.rc5-dev) </th>
+    <th> &#9745; (I2C Only) </th>
+    <th> <a href="https://openmv.io/collections/cams/products/openmv-cam-m7">Link</a> </th>
+    <th> 65.00 </th>
+    <th> <a href="https://github.com/NitinJSanket/RoboticsHardware/blob/master/Cameras.md#openmvh7">Sensor Specs</a>, <a href="https://cdn.shopify.com/s/files/1/0803/9211/files/OpenMV-F7.pdf?10726770933929369108">Sensor Datasheet</a> </th>
+  </tr>
  </table>
 
 ## Learning about Quadrotors
