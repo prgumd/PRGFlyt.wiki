@@ -346,6 +346,8 @@ Viola you just built a quadrotor which can perform position hold autonomously, a
 
 Note that ``Loiter`` and ``PosHold`` mode should ideally work in a similar way, but currently these modes have bugs and don't work as they should with Kakute F7AIO. 
 
+- **Write about FLOW_ENABLE**
+
 
 ### 2.4.2. Up Board Setup
 <a name="up"/>
