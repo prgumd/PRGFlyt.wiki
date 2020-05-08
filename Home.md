@@ -14,7 +14,7 @@ All our hardware platforms are named after dog breeds with the names representin
 | Name     |      Motor to Motor Length        |  Max. Weight | 
 |----------|-------------  |------ | 
 | [PRGWhippet](PRGWhippet) | 100 - 160 mm | 300 g| 
-| PRGCorgi | 180 - 210 mm | 700 g| 
+| [PRGCorgi](PRGCorgi) | 180 - 210 mm | 700 g| 
 | [PRGHusky](PRGHusky) | 240 - 360 mm | 1300 g |
 | PRGLabrador | 450 - 500 mm | 2000 g |
 | PRGMastiff | >= 650 mm | 3500 g |
