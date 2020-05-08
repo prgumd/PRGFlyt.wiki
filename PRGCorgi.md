@@ -323,3 +323,4 @@ Note that ``Loiter`` and ``PosHold`` mode should ideally work in a similar way, 
 - Write about direction
 - Connection diagram
 - BaudRate, Serial, filter freq
+- Fix for GCS
