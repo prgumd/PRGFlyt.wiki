@@ -89,7 +89,7 @@ Wiring for the PRGWhippetAlpha is divided into three steps, these three steps he
 
 The first step is the bare minimum to fly a manual quadrotor. This is similar to a racing quadrotor. This step should help obtain a basic tune before trying out any autonomy functionality.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/1.png" width="640"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/1.png" width="640"> 
 
 Once the aforementioned connections are made, please follow the instructions in Sections [3.4.1.1](#bl) to [3.4.1.3](#calib).
 
@@ -98,11 +98,11 @@ Once the aforementioned connections are made, please follow the instructions in 
 Now assuming you have a stable manually flying quadrotor, now it's time to get into some autonomy. First step is to hold altitude using a TFMini Lidar. The TFMini is connected to the KakuteF7AIO using a serial connection as shown below.
 
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/2.png" width="640"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/2.png" width="640"> 
 
 Now, go to Section [3.4.1.4](#althold) for software setup instructions.
 
-<a name="wiringpx4flow"/>
+<a name="wiringflow"/>
 
 Now, we have AltHold working perfectly, i.e., the vehicle can hold altitude on it's own using the feedback from the TFMini. Next, we want to hold position in full 3D as well. For this we will need to connect the PX4Flow sensor. In our experience, [PX4Flow v1.3.1 from Hobbypower](https://www.amazon.com/Hobbypower-PX4FLOW-Optical-PIXHAWK-Control/dp/B01FJVF1QM/ref=asc_df_B01FJVF1QM/?tag=hyprod-20&linkCode=df0&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016&psc=1&tag=&ref=&adgrpid=61059095029&hvpone=&hvptwo=&hvadid=309839945011&hvpos=1o5&hvnetw=g&hvrand=3874390054812292320&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007733&hvtargid=pla-568554353016) worked the best. 
 
@@ -110,7 +110,7 @@ Now, we have AltHold working perfectly, i.e., the vehicle can hold altitude on i
 Connect the PX4Flow as shown below.
 
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/3.png" width="640"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/3.png" width="640"> 
 
 Now, go to Section [3.4.1.6](#flowhold) for software setup instructions.
 
@@ -136,16 +136,16 @@ Now, follow the instructions from the [offical Kakute F7 AIO Manual](http://www.
 Now, press and hold the DFU button as shown below on the Kakute F7AIO while you plug in the USB to your computer. 
 (If you don't see ``DFU`` in Betaflight, please follow [this](https://www.youtube.com/watch?v=8mlNkIaFMPM) instruction.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU.png" width="480"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/DFU.png" width="480"> 
 
 
 Now, open the Betaflight configurator chrome app, it should say DFU on the top right corner as shown below. If this is not the case, follow the previous steps again carefully.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU1.png" width="480"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/DFU1.png" width="480"> 
 
 Now, select the correct board ``KakuteF7``, check ``Full chip erase`` and click on ``Load Firmware [Local]`` on the bottom right corner as shown below (Image Credits: OscarLiang.com). Then select the ``arducopter_with_bl.hex`` file we downloaded before.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/DFU3.jpg" width="480"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/DFU3.jpg" width="480"> 
 
 The click on ``Flash Firmware`` once the loading is complete. Wait for the firmware to complete flashing. 
 
@@ -170,7 +170,7 @@ Now, test the motors following the instructions [here](http://ardupilot.org/copt
 
 If any of the motors spin in the wrong direction, i.e., opposite to the one shown below, swap any two of the three wires for that particular motor which connect to the ESC. 
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/APMMotorLayout.jpg" width="480"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/APMMotorLayout.jpg" width="480"> 
 
 Once all the motors are in the correct order and they spin in the correct direction, calibrate the ESCs by following the instructions [here](http://ardupilot.org/copter/docs/esc-calibration.html).
 
@@ -238,21 +238,21 @@ Go back to Section [3.3.1](#wiringtfmini) for the wiring diagram to connect the 
 
 Restart your flight-controller by power cycling and disconnecting the USB cable. You should see the ``sonarrange`` values changing in ``Status`` tab of Mission Planner when you move the vehicle/TFMini. 
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/TFMiniMissionPlanner.jpg" width="480"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/TFMiniMissionPlanner.jpg" width="480"> 
 
 Note that to have quick access to this parameter you can right click on the numbers in the ``quick access tab`` in Mission Planner and change the number or rows and columns as shown below.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/QuickAccessMissionPlanner.png" width="480"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/QuickAccessMissionPlanner.png" width="480"> 
 
 The double click any icon and check the parameter you want to be displayed there as shown below.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/SonarRangeMissionPlanner.png" width="480"> 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/SonarRangeMissionPlanner.png" width="480"> 
 
 Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHold as shown below.
 
 - Enable Flight Mode switch
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/mp_setup_flight_mode.png" width="480">
+<img src="Images/PRGCorgi/Alpha/HWAssembly/mp_setup_flight_mode.png" width="480">
 
 Also, before you fly change a few EKF parameters which is used for state estimation shown below.
 
@@ -272,7 +272,7 @@ Once AltHold is works well, try the autotake off feature in AltHold mode as foll
 
 Start in AltHold mode and try to take off by moving throttle slowly to about 50% throttle, the quadrotor should slowly takeoff and hold altitude requiring minimal adjustments in roll, pitch and yaw. As again, you can adjust the ascent/descent rate by moving the throttle stick up/down respectively. You can land the quadrotor by moving the throttle stick slowly down.
 
-If your gains are still not perfect, proceed to Section [3.4.1.5.](#autotune) for autotuning your gains. If everything works well, we are can proceed to holding position using the optical flow sensor coupled with the TFMini Lidar. Now, go to Section [3.3.1](#wiringpx4flow) for wiring instructions of the PX4Flow sensor.
+If your gains are still not perfect, proceed to Section [3.4.1.5.](#autotune) for autotuning your gains. If everything works well, we are can proceed to holding position using the optical flow sensor coupled with the TFMini Lidar. Now, go to Section [3.3.1](#wiringflow) for wiring instructions of the Flow sensor.
 
 #### 3.4.1.5. (Optional) Fine-tune PIDs using Autotune
 <a name="autotune"/>
@@ -282,35 +282,24 @@ If your gains are still not perfect, proceed to Section [3.4.1.5.](#autotune) fo
 #### 3.4.1.6. FlowHold Mode
 <a name="flowhold"/>
 
-Unplug the connector that connects your Kakute F7AIO to your PX4Flow sensor and follow the steps below.
-
-The first step is to download a custom firmware which will force enable the PX4Flow to work on the Kakute F7AIO. This bug will probably be fixed on Ardupilot at some point and will not need this step. As of writing this article, you need this step. This fix was suggested in [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and comes from the fact that Kakute F7AIO is not defined in ``ardupilot/libraries/AP_HAL/AP_HAL_boards.h``. Download the custom arducopter firmware v3.6.11 with this fix from [here](https://drive.google.com/file/d/1LqKh8q4WA59-23EJCpJAqgqRoVRDPj4O/view?usp=sharing). However, you can refer to [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and do the necessary changes and finally compile the code following instructions [here](http://ardupilot.org/dev/docs/building-the-code.html) if you are feeling extra enthusiastic or want a different version.
-
-Now, flash the firmware following [these instructions](http://ardupilot.org/planner/docs/common-loading-firmware-onto-pixhawk.html). Note that you can do this directly with Mission Planner as the board already has a bootloader and you don't need to do this through the BetaFlight software again.
-
-Now, we'll prepare our PX4Flow sensor to be used with the arducopter firmware. 
-
-- The first step is to install QGroundControl (QGC) to flash firmware to the PX4Flow sensor. Download and install QGroundControl from [here](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html). Though QGC works on multiple operating systems, we found it to work best on Windows. 
-- Plug in the USB to the PX4Flow sensor and open QGC, if it doesn't show up then you have to install additional drivers. Download and manually install the PX4Flow Windows Driver from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow_win_driver.zip) which may in turn require allowing installing unsigned drivers.
-- Now, QGC should be able to detect your PX4Flow sensor. Download and unzip the PX4Flow-KLT Firmware from [here](http://download.ardupilot.org/downloads/wiki/advanced_user_tools/px4flow-klt-06Dec2014.zip). Note that other firmwares **do not work** with arducopter stack. 
-- Unplug the sensor, click on the ``Firmware`` tab and replug the sensor.
-- On the right hand side, click on the firmware version dropdown, and select ``Custom firmware file``. Click ``OK``. Then select the firmware downloaded above. QGC should now flash a firmware compatible with ArduPilot. QGC will now think that the sensor is a Pixhawk. Dont worry. Unplug the USB from the PX4Flow.
-
-Now connect the cable between Kakute F7AIO and PX4Flow. 
-
 **Remove the props.**
 
 Then, connect the USB to the Kakute F7AIO, don't forget to power everything from a battery first as the USB port doesn't provide enough power to power up everything. 
 
-If you see any errors you might have to calibrate the accelerometer again as given in Section [3.4.1.2](#calib). Also, note that the PX4Flow will not work if it is not getting altitude measurements from the TFMini Lidar.
+If you see any errors you might have to calibrate the accelerometer again as given in Section [3.4.1.2](#calib). Also, note that the Flow sensor might not work if it is not getting altitude measurements from the TFMini Lidar.
 
-Now, if you don't see any errors go to ``Status`` tab and look for ``opt_m_x``, ``opt_m_y`` values as shown below, they should be non zero and should change if you move your vehicle (with the PX4Flow sensor attached) around.
+Now, if you don't see any errors go to ``Status`` tab and look for ``opt_m_x``, ``opt_m_y`` values as shown below, they should be non zero and should change if you move your vehicle (with the flow sensor attached) around.
 
-<img src="Images/PRGWhippet/Alpha/HWAssembly/PX4Flow_CheckForData_MP.png" width="480">
+<img src="Images/PRGCorgi/Alpha/HWAssembly/PX4Flow_CheckForData_MP.png" width="480">
 
-Now, you are ready to fly in FlowHold mode except for two steps. Change the ``FLOW_ORIENT_YAW`` parameter to the angle your copter's horizontal axis makes with the X axis on the PX4Flow sensor, if you used our mounting direction, this value should be set to zero. Also, check for ``FLOW_ADDR``, this should be set to 0 if you haven't modified your PX4Flow sensor by soldering the jumpers on the back. More details about th I2C address can be found [here](https://docs.px4.io/v1.9.0/en/sensor/px4flow.html).  
+Here's the flow sensor direction for reference.
 
-If you change either of ``FLOW_ORIENT_YAW`` or  ``FLOW_ADDR``, power cycle your entire system and also unplug and replug your USB to your flight controller. Finally ensure that you are seeing changing values of ``opt_m_x``, ``opt_m_y`` in the ``Status`` tab before you proceed. **This is super important!**. 
+<img src="Images/PRGCorgi/Alpha/HWAssembly/FlowDirection.png" width="480">
+
+Mount the flow sensor such that +Y points to front of the quadrotor. If not adjust the ``FLOW_ORIENT_YAW`` parameter to reflect this angle.
+
+
+If you change either of ``FLOW_ORIENT_YAW``, power cycle your entire system and also unplug and replug your USB to your flight controller. Finally ensure that you are seeing changing values of ``opt_m_x``, ``opt_m_y`` in the ``Status`` tab before you proceed. **This is super important!**. 
 
 Now, change one of your flight modes in ``Config/Tuning > Flight Modes`` to ``FlowHold``. It is highly recommended that you have one mode as ``Stabilize``, other one as ``AltHold`` and preferably they are in this order ``Stabilize > AltHold > FlowHold`` as you don't want to accidently switch to ``FlowHold`` directly from ``Stabilize`` mode.
 
