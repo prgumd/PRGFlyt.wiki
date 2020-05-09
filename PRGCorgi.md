@@ -288,7 +288,7 @@ Then, connect the USB to the Kakute F7AIO, don't forget to power everything from
 
 If you see any errors you might have to calibrate the accelerometer again as given in Section [3.4.1.2](#calib). Also, note that the Flow sensor might not work if it is not getting altitude measurements from the TFMini Lidar.
 
-Change the following parameters for the flow sensor to work.
+Change the following parameters for the flow sensor to work. If you have connected your flow sensor to a different serial port adapt the number accordingly.
 
 | Parameter             |      Value        |  Notes |
 |----------|-------------  | -------------  |
@@ -302,24 +302,32 @@ Now, if you don't see any errors go to ``Status`` tab and look for ``opt_m_x``, 
 
 <img src="Images/PRGCorgi/Alpha/HWAssembly/PX4Flow_CheckForData_MP.png" width="480">
 
+Once you're seeing changing flow values, you can mount the flow sensor as described next.
+
 Here's the flow sensor direction for reference.
 
 <img src="Images/PRGCorgi/Alpha/HWAssembly/FlowDirection.png" width="480">
 
 Mount the flow sensor such that +Y points to front of the quadrotor. If not adjust the ``FLOW_ORIENT_YAW`` parameter to reflect this angle.
 
-
 If you change either of ``FLOW_ORIENT_YAW``, power cycle your entire system and also unplug and replug your USB to your flight controller. Finally ensure that you are seeing changing values of ``opt_m_x``, ``opt_m_y`` in the ``Status`` tab before you proceed. **This is super important!**. 
+
+Finally, set the following flags to use optical flow in EKF2:
+
+
+| Parameter             |      Value        |  Notes |
+|----------|-------------  | -------------  |
+| ``EK2_GPS_TYPE`` | 3 | Do not use GPS as we are indoors |
+| ``EK2_FLOW_DELAY`` | 80 | Flow valus delay by this much from IMU in ms |
 
 Now, change one of your flight modes in ``Config/Tuning > Flight Modes`` to ``FlowHold``. It is highly recommended that you have one mode as ``Stabilize``, other one as ``AltHold`` and preferably they are in this order ``Stabilize > AltHold > FlowHold`` as you don't want to accidently switch to ``FlowHold`` directly from ``Stabilize`` mode.
 
 Unplug your quadrotor from the PC, place the quadrotor outdoor or in a netted area indoor. Arm it in ``Stabilize`` mode, fly upto a meter high and switch to ``AltHold`` mode, the quadrotor should be holding altitude which requires minor correction from the user for keeping it in place. Now, when the quadrotor is almost stable switch it to ``FlowHold`` mode, you should have a quadrotor which can hold position on its own. 
 
+If your quadrotor is oscillating then change ``FHLD_FILT_HZ`` to 2. 
+
 Viola you just built a quadrotor which can perform position hold autonomously, all on its own without the need of an external motion capture system. 
 
 Note that ``Loiter`` and ``PosHold`` mode should ideally work in a similar way, but currently these modes have bugs and don't work as they should with Kakute F7AIO. 
 
-- Write about direction
-- Connection diagram
-- BaudRate, Serial, filter freq
-- Fix for GCS
+- Fix for GCS and CX-OF force flow 
