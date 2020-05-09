@@ -288,6 +288,16 @@ Then, connect the USB to the Kakute F7AIO, don't forget to power everything from
 
 If you see any errors you might have to calibrate the accelerometer again as given in Section [3.4.1.2](#calib). Also, note that the Flow sensor might not work if it is not getting altitude measurements from the TFMini Lidar.
 
+Change the following parameters for the flow sensor to work.
+
+| Parameter             |      Value        |  Notes |
+|----------|-------------  | -------------  |
+| ``FLOW_ENABLE`` | 1 | Read optical flow data |
+| ``SERIAL3_BAUD`` | 19 | 19200 baud rate|
+| ``SERIAL3_PROTOCOL`` | 18 | Optical flow |
+
+Now, power cycle the system.
+
 Now, if you don't see any errors go to ``Status`` tab and look for ``opt_m_x``, ``opt_m_y`` values as shown below, they should be non zero and should change if you move your vehicle (with the flow sensor attached) around.
 
 <img src="Images/PRGCorgi/Alpha/HWAssembly/PX4Flow_CheckForData_MP.png" width="480">
