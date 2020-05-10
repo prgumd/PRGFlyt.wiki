@@ -250,8 +250,6 @@ The double click any icon and check the parameter you want to be displayed there
 
 Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHold as shown below.
 
-- Enable Flight Mode switch
-
 <img src="Images/PRGCorgi/Alpha/HWAssembly/mp_setup_flight_mode.png" width="480">
 
 Also, before you fly change a few EKF parameters which is used for state estimation shown below.
@@ -281,6 +279,9 @@ If your gains are still not perfect, proceed to Section [3.4.1.5.](#autotune) fo
 
 #### 3.4.1.6. FlowHold Mode
 <a name="flowhold"/>
+
+
+The first step is to download a custom firmware which will force enable the CX-OF flow to work on the Kakute F7AIO and also fix a bug which makes optical flow values only appear on dataflash logs but not on ground control station (Mission Planner). The optical flow focing fix was suggested in [this blog post](https://github.com/ArduPilot/ardupilot/issues/10105) and comes from the fact that Kakute F7AIO is not defined in ``ardupilot/libraries/AP_HAL/AP_HAL_boards.h`` The flow values not showing on ground control station fix was suggested in [this blog post](https://github.com/ArduPilot/ardupilot/pull/13182) and should be fixed in Ardupilot 4.0.0 and above. Download the custom arducopter firmware v3.6.11 with this fix from [here](https://drive.google.com/file/d/1ORidkjP5WUvIc8fZjQSCjoZFkgk7SFJ-/view?usp=sharing). 
 
 **Remove the props.**
 
@@ -329,5 +330,3 @@ If your quadrotor is oscillating then change ``FHLD_FILT_HZ`` to 2.
 Viola you just built a quadrotor which can perform position hold autonomously, all on its own without the need of an external motion capture system. 
 
 Note that ``Loiter`` and ``PosHold`` mode should ideally work in a similar way, but currently these modes have bugs and don't work as they should with Kakute F7AIO. 
-
-- Fix for GCS and CX-OF force flow 

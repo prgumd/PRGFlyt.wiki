@@ -276,8 +276,6 @@ The double click any icon and check the parameter you want to be displayed there
 
 Now, go to ``Initial Setup > Flight Modes`` and change one of the modes to AltHold as shown below.
 
-- Enable Flight Mode switch
-
 <img src="Images/PRGWhippet/Alpha/HWAssembly/mp_setup_flight_mode.png" width="480">
 
 Also, before you fly change a few EKF parameters which is used for state estimation shown below.
