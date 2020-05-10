@@ -65,10 +65,10 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <tr>
     <td> Holybro Kakute F7 AIO V1.5 </td>
     <td> ArduCopter 3.6.11 </td>
-    <td> &#9744; </td>
-    <td> &#9744; </td>
-    <td> &#9744; </td>
-    <td> &#9744; </td>
+    <td> &#9745; </td>
+    <td> &#9745; </td>
+    <td> &#9745; (Force Source) </td>
+    <td> &#9745; (Force Source) </td>
     <td> <a href="https://shop.holybro.com/kakute-f7-aio-v15_p1173.html">Link</a> </td>
     <td> 49.00 </td>
   </tr>
@@ -179,6 +179,14 @@ Note that each quadrotor can be built with different autopilot softwares and eac
     <th> <a href="https://openmv.io/collections/cams/products/openmv-cam-m7">Link</a> </th>
     <th> 65.00 </th>
     <th> <a href="https://github.com/NitinJSanket/RoboticsHardware/blob/master/Cameras.md#openmvh7">Sensor Specs</a>, <a href="https://cdn.shopify.com/s/files/1/0803/9211/files/OpenMV-F7.pdf?10726770933929369108">Sensor Datasheet</a> </th>
+  </tr>
+  <tr>
+    <th> FPV Optical Flow Sensor </th>
+    <th> &#9745; (3.6.11 - 4.0.0.rc5-dev) </th>
+    <th> &#9745; (UART Only) </th>
+    <th> <a href="https://www.aliexpress.com/item/4000169663950.html?spm=a2g0o.productlist.0.0.22cc576cbzFWHQ&algo_pvid=53b9b1ef-f071-4c79-86f2-fa0b93d3f30c&algo_expid=53b9b1ef-f071-4c79-86f2-fa0b93d3f30c-8&btsid=0ab6f82315890954361434688e04e3&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_">Link</a> </th>
+    <th> 12.89 </th>
+    <th> <a href="https://www.aliexpress.com/item/4000169663950.html?spm=a2g0o.productlist.0.0.22cc576cbzFWHQ&algo_pvid=53b9b1ef-f071-4c79-86f2-fa0b93d3f30c&algo_expid=53b9b1ef-f071-4c79-86f2-fa0b93d3f30c-8&btsid=0ab6f82315890954361434688e04e3&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_">Sensor Specs</a></th>
   </tr>
  </table>
 
