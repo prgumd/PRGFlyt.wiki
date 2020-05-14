@@ -36,7 +36,7 @@ PRGCorgiAlpha is a 180 - 210 mm size micro quadrotor built from scratch using th
 
 | Item          |      Qty        |  Price/Item (USD) | Cost (USD) |  Sourcing Link(s) |
 |----------|-------------  |------ | ------ | ------ |
-| EMAX MT1806 2280 KV Motors |  4 | 14 | 56 | [Link](https://emaxmodel.com/catalog/product/view/id/3/s/emax-multicopter-motor-mt1806/) |
+| EMAX MT2206 1900 KV Motors |  4 | 17 | 68 | [Link](https://www.altitudehobbies.com/products/emax-mt2206-1900kv-brushless-motor-ccw) |
 | Lumenier 35A 4In1 ESC |  1 | 60 | 60 | [Link](https://www.getfpv.com/lumenier-blheli-32-35a-4-in-1-esc-2-4s-w-bec-3a-12v-1a-5v-dshot-1200.html) |
 | Optical Flow Module |  1 | 13 | 13 | [Link](https://www.aliexpress.com/item/33002000486.html) |
 | TFMini Lidar Module |  1 | 45 | 45 | [Link](https://www.sparkfun.com/products/14588) |
